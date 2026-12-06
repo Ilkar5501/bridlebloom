@@ -1597,12 +1597,12 @@ const ACH=[
 const ACH_TIER={first:0,right:0,debunk:0,photo:1,wire:1,giant:1,late:1,painted:1,archivist:1,barn:1,demand:1,brink:1,sharp:1,partner:1,unbeaten:2,threepeat:2,sweep:2,classic:2,globe:2,homegrown:2,fullhouse:2,golden:2,matriarch:2,million:2,toppled:2,saddle:2,worldtour:3,crown:3,line:3,house:3,complete:3,ledger:3,fifty:3};
 const ACH_PRIZE=[50,200,500,1500],ACH_LEVEL=['Bronze','Silver','Gold','Legendary'],achPrize=id=>ACH_PRIZE[ACH_TIER[id]??0];
 const TROPHY_KEY='bridle-bloom-trophies';
-const allTrophies=()=>{try{return JSON.parse(localStorage.getItem(TROPHY_KEY))||{}}catch(e){return {}}};
+try{localStorage.removeItem(TROPHY_KEY)}catch(e){}
 let achQueue=[],achBusy=false;
 function achToast(){if(achBusy||!achQueue.length)return;achBusy=true;const n=achQueue.shift();toast('🏆 Achievement: '+n);Music.sfx('win');setTimeout(()=>{achBusy=false;achToast()},2600)}
 function award(id){
  if(S.slot==null||(S.ach=S.ach||{})[id]!=null)return;const a=ACH.find(x=>x[1]===id);if(!a)return;
- S.ach[id]=S.tick;try{const g=allTrophies();g[id]=true;localStorage.setItem(TROPHY_KEY,JSON.stringify(g))}catch(e){}
+ S.ach[id]=S.tick;
  pay('Achievements',achPrize(id));note('Achievement unlocked: '+a[2]+'. Prize: '+money(achPrize(id))+'.');achQueue.push(a[2]+' · +'+money(achPrize(id)));achToast();save()}
 const bredHere=h=>!!h&&(h.home||h.born>=0&&h.parents?.length===2&&h.owner!=='rival');
 const proven=(h,t)=>!!h&&(knownTraits(h).includes(t)||(h.ev?.[t]||0)>=3);
@@ -1645,10 +1645,10 @@ function sweepAch(){
  if(mineH.some(h=>(h.owner==='memorial'||h.rested||age(h)>9)&&h.starts>=5&&h.wins===h.starts))award('unbeaten');
  if(S.retired)award('fifty')}
 function trophyRoom(){
- const got=S.ach||{},global=allTrophies(),n=ACH.filter(a=>got[a[1]]!=null).length;
+ const got=S.ach||{},n=ACH.filter(a=>got[a[1]]!=null).length;
  const when=t=>'Year '+(Math.floor(t/16)+1)+', '+seasons[Math.floor(t/4)%4];
- return '<div class="panel"><h2>Trophy room</h2>'+small(n+' of '+ACH.length+' achievements earned at this ranch. Each pays a cash prize when earned: Bronze '+money(ACH_PRIZE[0])+', Silver '+money(ACH_PRIZE[1])+', Gold '+money(ACH_PRIZE[2])+', Legendary '+money(ACH_PRIZE[3])+'. Dashed cards were earned on another of your ranches.')+
-  [...new Set(ACH.map(a=>a[0]))].map(g=>'<h3>'+g+'</h3><div class="trophies">'+ACH.filter(a=>a[0]===g).map(([,id,name,desc])=>{const mine=got[id]!=null,other=!mine&&global[id];
+ return '<div class="panel"><h2>Trophy room</h2>'+small(n+' of '+ACH.length+' achievements earned at this ranch. Each pays a cash prize when earned: Bronze '+money(ACH_PRIZE[0])+', Silver '+money(ACH_PRIZE[1])+', Gold '+money(ACH_PRIZE[2])+', Legendary '+money(ACH_PRIZE[3])+'.')+
+  [...new Set(ACH.map(a=>a[0]))].map(g=>'<h3>'+g+'</h3><div class="trophies">'+ACH.filter(a=>a[0]===g).map(([,id,name,desc])=>{const mine=got[id]!=null,other=false;
    return '<div class="trophy '+(mine?'got':other?'other':'lock')+'"><b><i>'+(mine||other?'🏆':'🔒')+'</i>'+name+'</b>'+desc+'<em class="prize">'+ACH_LEVEL[ACH_TIER[id]??0]+' · '+money(achPrize(id))+'</em>'+(mine?'<small>'+when(got[id])+'</small>':other?'<small>Earned on another ranch</small>':'')+'</div>'}).join('')+'</div>').join('')+'</div>'}
 
 /* ---------- Watching a race you bet on ---------- */
