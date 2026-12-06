@@ -850,7 +850,7 @@ function openMeet(i){return meets[i].when()}
 function meetIssue(h,i){
  const m=meets[i];
  if(!m.when())return m.tier<2&&season()===3?'No local or national racing in winter. Racing starts again in spring.':'This race isn’t running this week. It runs '+m.sched+'.';
- if(S.ran?.tick===S.tick&&S.ran.races.includes(i))return 'This week’s '+m.name+' has already been run.';
+ if(S.ran?.tick===S.tick&&S.ran.races.includes(i)||S.entered?.tick===S.tick&&S.entered.races.includes(i))return 'This week’s '+m.name+' has already been run. It runs again '+m.sched+'.';
  if(S.bets?.some(b=>b.tick===S.tick&&b.i===i))return 'You have a bet on this race, so your horses can’t run in it.';
  if(S.rep<m.rep)return m.name+' needs a ranch reputation of '+m.rep+'. You have '+S.rep+'.';
  if(!h)return '';const a=age(h);
