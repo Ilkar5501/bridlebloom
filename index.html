@@ -1358,9 +1358,10 @@ function dealModal(){
   '<div class="actions">'+button('Send offer','sendOffer()','primary')+button('Accept their terms','acceptAsk()','small')+button('Walk away','closeModal()','small')+'</div>')}
 function readOffer(j){const g=k=>Math.max(0,+(document.getElementById('deal-'+k)?.value||0)),race=j.kind==='race';return {pct:race?Math.min(30,g('pct')):0,salary:g('salary')/50,bonus:race?g('bonus')/50:0,signing:g('signing')/50,years:+document.getElementById('deal-years').value}}
 function judge(j,o){
- const a=j.ask,part=(v,w)=>w?Math.min(1.4,v/w):1;
+ const a=j.ask,part=(v,w)=>w?Math.min(1.4,v/w):1,keys=j.kind==='race'?['pct','salary','bonus','signing']:['salary','signing'];
+ if(keys.every(k=>(o[k]||0)>=(a[k]||0))&&Math.abs(o.years-a.years)<=1)return 'accept';
  let score=j.kind==='race'?.4*part(o.pct,a.pct)+.35*part(o.salary,a.salary)+.15*part(o.bonus,a.bonus)+.1*part(o.signing,a.signing):.8*part(o.salary,a.salary)+.2*part(o.signing,a.signing);
- score-=.03*Math.abs(o.years-a.years);const need=.96+.06*jQuality(j);
+ score-=.03*Math.abs(o.years-a.years);const need=Math.min(.99,.96+.06*jQuality(j));
  return score>=need?'accept':score>=need-.22?'counter':'refuse'}
 function sendOffer(){
  const j=findJ(deal.id),o=readOffer(j);deal.offer=o;
@@ -1369,7 +1370,7 @@ function sendOffer(){
  if(v==='accept'){signJockey(j,o);closeModal();save();render();toast(j.name+' accepted your offer.');return}
  j.patience--;
  if(j.patience<=0){const ext=j.contract?.team==='you',wk=ext?j.contract.ends-S.tick:9;j.cool=S.tick+Math.min(4,Math.max(1,wk-1));j.patience=3;j.ask=ext?{...j.ask}:askFor(j);save();closeModal();render();toast(j.name+' has stopped talking for now. Try again in '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.');return}
- if(v==='counter'){const a=j.ask;for(const k of ['pct','salary','bonus','signing'])if(o[k]<a[k])a[k]=k==='pct'?Math.round((a[k]+o[k]))/2:Math.round((a[k]+o[k])/2);a.years=o.years;deal.offer={...a};deal.msg=j.name+'’s agent came back with a counteroffer. Their new asking terms are shown below.'}
+ if(v==='counter'){const a=j.ask;for(const k of ['pct','salary','bonus','signing'])if(o[k]<a[k])a[k]=k==='pct'?Math.round((a[k]+o[k]))/2:Math.round((a[k]+o[k])/2);a.years=o.years;if((j.kind==='race'?['pct','salary','bonus','signing']:['salary','signing']).every(k=>(o[k]||0)>=(a[k]||0))){j.patience++;signJockey(j,o);closeModal();save();render();toast(j.name+' accepted your offer.');return}deal.offer={...a};deal.msg=j.name+'’s agent came back with a counteroffer. Their new asking terms are shown below.'}
  else deal.msg='They turned that down flat. Try something closer to their asking terms.';
  save();render();dealModal()}
 function acceptAsk(){const j=findJ(deal.id),a=j.ask;if(S.cash<a.signing){deal.msg='You don’t have enough cash for their signing bonus.';return dealModal()}signJockey(j,{...a});closeModal();save();render();toast(j.name+' signed.')}
