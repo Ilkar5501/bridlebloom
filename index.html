@@ -113,7 +113,7 @@ html,body,#app{width:100%;height:100%;margin:0;overflow:hidden;background:#293d3
 .rl-list{display:grid;gap:4px;margin-top:10px}.rl-list div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:6px 8px;background:#efe4c9;font-size:13px}.rl-list span{color:#7a6a4d}
 .cmp-pick .kicker{margin-top:10px}.cmp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cmp-wrap{overflow-x:auto;margin-top:12px}.cmp{border-collapse:collapse;min-width:100%;font-size:13px}.cmp th,.cmp td{border:1px solid #d9caa6;padding:8px;vertical-align:top;text-align:left;min-width:150px}.cmp tr>th:first-child{min-width:110px;background:#efe4c9;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40}.cmp th b{font:16px Georgia,serif}.cmp th button{margin-top:6px}
 @media(max-width:700px){.toolbelt{top:106px;left:8px}.tool span:last-child{display:none}.tool{padding:6px}}
-.pairs{width:100%;border-collapse:collapse;font-size:13px}.pairs th,.pairs td{padding:8px;border-bottom:1px solid #d9caa6;text-align:left;vertical-align:top}.pairs th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40;background:#efe4c9}.pairs .link{cursor:pointer;text-decoration:underline dotted}</style></head>
+.pairs{width:100%;border-collapse:collapse;font-size:13px}.pairs th,.pairs td{padding:8px;border-bottom:1px solid #d9caa6;text-align:left;vertical-align:top}.pairs th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40;background:#efe4c9}.pairs .link{cursor:pointer;text-decoration:underline dotted}.rl-list{max-height:168px;overflow-y:auto;padding-right:4px;overscroll-behavior:contain}.rl-list div{flex:none}</style></head>
 <body><div id="app"></div><div id="toast" role="status"></div><dialog id="dialog"></dialog><script>/* Small integer sprites, shared by the stable ledger and the two animated scenes. */
 (() => {
   const W = 440, H = 198;
@@ -1822,7 +1822,7 @@ function raceLog(h){
  const wins=rs.filter(x=>x.pos===1).length,earned=rs.reduce((a,x)=>a+x.gross,0);
  return '<h3 style="margin-top:22px">Race log</h3>'+small('Each point is one race. Higher means the horse ran better that day. Hover or tap a point for the result.')+chips+svg+
   '<div class="rl-legend"><span><i style="background:#c9962b"></i>Won</span><span><i style="background:#4d7a52"></i>2nd–3rd</span><span><i style="background:#9a8a6a"></i>Unplaced</span><span class="rl-sum">'+rs.length+' race'+(rs.length===1?'':'s')+' · '+wins+' win'+(wins===1?'':'s')+' · '+money(earned)+' won</span></div>'+
-  '<div class="rl-list">'+rs.slice(-6).reverse().map(x=>'<div><b>'+(x.gross?money(x.gross)+' won':'No prize')+' | '+ORD[x.pos-1]+'/'+x.n+'</b><span>'+meets[x.i].name+' · '+when(x.t)+'</span></div>').join('')+'</div>'}
+  '<div class="rl-list">'+rs.slice().reverse().map(x=>'<div><b>'+(x.gross?money(x.gross)+' won':'No prize')+' | '+ORD[x.pos-1]+'/'+x.n+'</b><span>'+meets[x.i].name+' · '+when(x.t)+'</span></div>').join('')+'</div>'}
 
 /* ---------- Compare horses ---------- */
 let cmpSel=[];
