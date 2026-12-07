@@ -101,7 +101,7 @@ html,body,#app{width:100%;height:100%;margin:0;overflow:hidden;background:#293d3
 .tb-tag{font-size:11px;padding:2px 6px;background:#e9d9ae;color:#5a4320}.tb-tag.neg,b.neg{background:#e8c4b8;color:#7a2d1d}.tb-cat{margin-left:auto;font-size:11px;color:#8a7a5a;text-transform:uppercase;letter-spacing:.05em}
 .tb-body{padding:0 12px 12px}.tb-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}.tb-facts div{font-size:13px;background:#efe4c9;padding:8px}.tb-facts span{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:#8a7a5a;margin-bottom:2px}.tb-horses{display:flex;flex-wrap:wrap;gap:6px}
 @media(max-width:700px){.tb-facts{grid-template-columns:1fr}}
-.rep-pill{font-style:normal;color:#f3d98a;cursor:help;white-space:nowrap}</style></head>
+.rep-pill{font-style:normal;color:#f3d98a;cursor:help;white-space:nowrap}.posted.rival-bid{border-color:#b9603a;background:#f6e2d4}</style></head>
 <body><div id="app"></div><div id="toast" role="status"></div><dialog id="dialog"></dialog><script>/* Small integer sprites, shared by the stable ledger and the two animated scenes. */
 (() => {
   const W = 440, H = 198;
@@ -584,7 +584,7 @@ function signJockey(j,t){
  if(t.signing)pay('Jockey signing bonuses',-t.signing);
  const start=j.contract?.team==='you'?Math.max(S.tick,j.contract.ends):S.tick;
  j.contract={team:'you',pct:t.pct,salary:t.salary,bonus:t.bonus,ends:start+t.years*16,years:t.years};
- j.patience=3;j.ask=null;note('You signed '+j.name+' for '+t.years+' year'+(t.years>1?'s':'')+'.')}
+ const ext=!!j.extOpen;j.patience=3;j.ask=null;j.rivalBid=null;j.extOpen=false;note((ext?'You extended '+j.name+'’s contract by ':'You signed '+j.name+' for ')+t.years+' year'+(t.years>1?'s':'')+'.')}
 function initJockeys(){
  S.jockeys=[];
  const kit=makeJockey('race','prospect','Kit Rowan');kit.born=year()-19;kit.cap=Math.max(kit.cap,9);kit.grow=5;kit.rides=rint(380,520);kit.wins=Math.round(kit.rides*.06);kit.places=Math.round(kit.wins*1.8);
@@ -597,7 +597,13 @@ function initJockeys(){
  for(const j of S.jockeys)j.ask=askFor(j)}
 function jockeyWeek(){
  // Contracts that run out turn riders into free agents.
+ for(const j of mine()){const wk=j.contract.ends-S.tick;
+  if(wk<=8&&!j.extOpen){j.extOpen=true;j.ask=extAsk(j);j.patience=3;j.cool=0;note(j.name+'’s contract ends in '+wk+' weeks. Their agent has sent terms for an extension. Answer them in the Jockeys room.')}
+  if(wk<=4&&wk>0&&!j.rivalBid&&Math.random()<.12+.3*jQuality(j)){const b=askFor(j),f=rint(0,farms.length-1);for(const k of ['pct','salary','bonus','signing'])b[k]=k==='pct'?Math.round(b[k]*1.1*2)/2:Math.round(b[k]*1.15);j.rivalBid={...b,team:f};
+   for(const k of ['pct','salary','bonus','signing'])j.ask[k]=Math.max(j.ask[k],b[k]);note(farms[f]+' has offered '+j.name+' a contract. Match it before their deal ends in '+wk+' week'+(wk===1?'':'s')+', or they’ll leave for '+farms[f]+'.')}}
  for(const j of S.jockeys){if(j.retired||!j.contract||j.contract.ends>S.tick)continue;
+  if(j.contract.team==='you'&&j.rivalBid){const b=j.rivalBid;note(j.name+' has left to sign with '+farms[b.team]+'.');j.contract={team:b.team,ends:S.tick+16*b.years};j.rivalBid=null;j.extOpen=false;j.ask=null;continue}
+  if(j.contract.team==='you'){j.extOpen=false}
   if(j.contract.team==='you')note(j.name+'’s contract ended. They are now a free agent, so rival ranches can hire them.');
   if(j.contract.team!=='you'&&j.kind==='race'&&ranchJockeys(j.contract.team).length<=2+(j.contract.team>=2?1:0)&&Math.random()<.6){j.contract.ends=S.tick+16*rint(1,3);continue}
   j.contract=null;j.ask=askFor(j);j.patience=3}
@@ -1316,7 +1322,7 @@ function bookRide(id){rider=id;go('Race day')}
 function jockeyCard(j){
  const c=j.contract,yours=c?.team==='you',wk=c?Math.max(0,c.ends-S.tick):0,race=j.kind==='race';
  let body='',acts='';
- if(yours){body=termsLine(c)+small(wk<=8?'<b>Contract ends in '+wk+' week'+(wk===1?'':'s')+'.</b> Their agent has sent terms for a new deal.':'Contract runs '+wk+' more weeks.');acts=(wk<=8?button('Answer the agent','negotiate('+j.id+')','primary small'):'')+(race?button('Book for a race','bookRide('+j.id+')','small'):'')+button('Release','releaseAsk('+j.id+')','small')}
+ if(yours){const a=wk<=8?(j.ask||(j.ask=extAsk(j))):null,b=j.rivalBid;body=termsLine(c)+small(wk<=8?'<b>Contract ends in '+wk+' week'+(wk===1?'':'s')+'.</b> Their agent has sent terms for an extension:':'Contract runs '+wk+' more weeks. You can extend it once 8 weeks are left.')+(a?'<div class="posted"><b>Extension terms</b>'+termsLine(a,true)+'</div>':'')+(b?'<div class="posted rival-bid"><b>'+farms[b.team]+' has offered</b>'+termsLine(b,true)+small('Match it and they stay. If you don’t, they leave for '+farms[b.team]+' when this contract ends.')+'</div>':'');acts=(wk<=8?action('Negotiate extension','negotiate('+j.id+')','primary small',S.tick<j.cool?'Not talking again for '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.':'')+(b?action('Match offer · '+money(b.signing)+' up front','matchBid('+j.id+')','small primary',S.cash<b.signing?'Not enough cash for the signing bonus.':''):''):'')+(race?button('Book for a race','bookRide('+j.id+')','small'):'')+button('Release','releaseAsk('+j.id+')','small')}
  else{const a=j.ask||(j.ask=askFor(j));body='<div class="posted"><b>Posted contract</b>'+termsLine(a,true)+'</div>'+(race?small('No contract needed for a single race: book them at the race entry desk and they keep '+jFee(j)+'% of any prize money.'):'');acts=action('Make a contract offer','negotiate('+j.id+')','primary small',S.tick<j.cool?'Not talking again for '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.':'')+(race?button('Book for one race','bookRide('+j.id+')','small'):'')}
  const rec=race?Math.round(winRate(j)*100)+'% win rate · '+j.wins.toLocaleString()+' wins from '+j.rides.toLocaleString()+' career rides · about '+ridesPerYear(j).toLocaleString()+' rides a year':j.rides.toLocaleString()+' workouts led in their career';
  return '<div class="panel jcard"><div class="row"><div><b class="jname">'+j.name+'</b><div class="sub">'+(race?tip(j.style,j.style):tip('Stable rider','exercise'))+' · age '+jAge(j)+' · '+jLabel(j)+'</div></div>'+badge(yours?'Your rider':'Free agent',yours?'gold':'green')+'</div>'+jStats(j)+
@@ -1327,12 +1333,12 @@ function jockeyRoom(){
  '<div class="actions">'+tab('race','Jockeys')+tab('exercise','Stable riders')+'</div>'+small('Salaries and lodging cost you '+money(weeklyWages())+' a week in total.')+small('<b>Rider rooms:</b> each stable block has a room for 1 jockey and 1 stable rider, so you have room for '+riderRooms()+' of each. You have '+mine('race').length+' jockey'+(mine('race').length===1?'':'s')+' and '+mine('exercise').length+' stable rider'+(mine('exercise').length===1?'':'s')+'. You can hire more, but anyone without a room lives off-site, and you pay '+money(LODGING)+' a week for each one’s lodging.')+
  '<h3 class="jsec">Working for you</h3>'+(mine(k).map(jockeyCard).join('')||small('Nobody yet.'))+
  '<h3 class="jsec">'+tip('Free agents','freeagent')+'</h3>'+small('Free agents come and go every week, and other ranches sign the best ones quickly.')+(freeAgents(k).sort((a,b)=>jQuality(b)-jQuality(a)).map(jockeyCard).join('')||small('No free agents right now. Check back next week.'))+'</div>'}
-function negotiate(id){const j=findJ(id);if(!j)return;if(S.tick<j.cool)return toast(j.name+' isn’t ready to talk yet.');if(!j.ask)j.ask=askFor(j);deal={id:j.id,msg:'',offer:{...j.ask}};dealModal()}
+function negotiate(id){const j=findJ(id);if(!j)return;if(S.tick<j.cool)return toast(j.name+' isn’t ready to talk yet.');if(!j.ask)j.ask=j.contract?.team==='you'?extAsk(j):askFor(j);deal={id:j.id,msg:'',offer:{...j.ask}};dealModal()}
 function dealModal(){
  const j=findJ(deal.id),a=j.ask,o=deal.offer,race=j.kind==='race',ext=j.contract?.team==='you';
  const num=(k,label,key,val,step)=>'<label class="field">'+tip(label,key)+'<input type="number" id="deal-'+k+'" min="0" step="'+step+'" value="'+val+'"></label>';
- modal((ext?'New contract · ':'Offer to ')+j.name,(deal.msg?'<div class="account-slip"><p>'+deal.msg+'</p></div>':'')+
-  '<div class="posted"><b>'+(ext?'Their agent asks for':'They are asking for')+'</b>'+termsLine(a,true)+'</div>'+
+ modal((ext?'Extend contract · ':'Offer to ')+j.name,(deal.msg?'<div class="account-slip"><p>'+deal.msg+'</p></div>':'')+
+  '<div class="posted"><b>'+(ext?'Their agent asks for':'They are asking for')+'</b>'+termsLine(a,true)+'</div>'+(ext&&j.rivalBid?small('<b>'+farms[j.rivalBid.team]+' has offered '+money(j.rivalBid.salary)+' a year'+(race?' and a '+j.rivalBid.pct+'% cut':'')+'.</b> They won’t take less than that.'):'')+
   small(j.name+' is '+{Prospect:'a prospect',Developing:'still developing',Established:'an established rider'}[jLabel(j)]+'. '+(jQuality(j)>.5?'Top riders expect close to their asking price.':'Newer riders leave more room to bargain.')+' Patience: '+'●'.repeat(Math.max(0,j.patience))+'○'.repeat(Math.max(0,3-j.patience)))+
   '<div class="deal-grid">'+(race?num('pct','Prize cut (%)','contractcut',o.pct,.5):'')+num('salary','Salary per year ($)','salary',Math.round(o.salary*50),500)+(race?num('bonus','Win bonus ($)','bonus',Math.round(o.bonus*50),100):'')+num('signing','Signing bonus ($)','signing',Math.round(o.signing*50),500)+
   '<label class="field">Length<select id="deal-years">'+[1,2,3,4].map(y=>'<option value="'+y+'" '+(y===o.years?'selected':'')+'>'+y+' year'+(y>1?'s':'')+'</option>').join('')+'</select></label></div>'+
@@ -1350,7 +1356,7 @@ function sendOffer(){
  const v=judge(j,o);
  if(v==='accept'){signJockey(j,o);closeModal();save();render();toast(j.name+' accepted your offer.');return}
  j.patience--;
- if(j.patience<=0){j.cool=S.tick+4;j.patience=3;j.ask=askFor(j);save();closeModal();render();toast(j.name+' has stopped talking for now. Try again in 4 weeks.');return}
+ if(j.patience<=0){const ext=j.contract?.team==='you',wk=ext?j.contract.ends-S.tick:9;j.cool=S.tick+Math.min(4,Math.max(1,wk-1));j.patience=3;j.ask=ext?{...j.ask}:askFor(j);save();closeModal();render();toast(j.name+' has stopped talking for now. Try again in '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.');return}
  if(v==='counter'){const a=j.ask;for(const k of ['pct','salary','bonus','signing'])if(o[k]<a[k])a[k]=k==='pct'?Math.round((a[k]+o[k]))/2:Math.round((a[k]+o[k])/2);a.years=o.years;deal.offer={...a};deal.msg=j.name+'’s agent came back with a counteroffer. Their new asking terms are shown below.'}
  else deal.msg='They turned that down flat. Try something closer to their asking terms.';
  save();render();dealModal()}
@@ -1773,6 +1779,11 @@ function tbFilter(){let shown=0;document.querySelectorAll('#traitbook .tb-item')
 function repUnlockList(){const u=meets.filter(m=>m.rep>0).map(m=>[m.rep,m.name]);for(let f=1;f<4;f++)u.push([f*2,farms[f]+'’s stallions']);return u.sort((a,b)=>a[0]-b[0])}
 function repTip(){const nx=repUnlockList().filter(([r])=>r>S.rep),n=nx[0];return 'Reputation '+S.rep+'. You earn it by winning races: +1 for the Dash, up to +8 for an international championship. '+(n?'Next unlock at '+n[0]+': '+nx.filter(x=>x[0]===n[0]).map(x=>x[1]).join(', ')+'.':'Everything is open to you.')}
 function repUnlocks(old){const got=repUnlockList().filter(([r])=>r>old&&r<=S.rep).map(x=>x[1]);if(got.length){note('Your reputation reached '+S.rep+'. Now open to you: '+got.join(', ')+'.');setTimeout(()=>toast('Reputation '+S.rep+' · now open: '+got.join(', ')),2800)}}
+
+/* ---------- Extension helpers ---------- */
+// Riders who have done well for you ask for a raise; the ask follows their current record and skills.
+function extAsk(j){const a=askFor(j),c=j.contract||{};for(const k of ['pct','salary','bonus'])if(c[k]!=null)a[k]=Math.max(a[k],k==='pct'?c[k]:Math.round(c[k]*1.05));a.signing=Math.round(a.signing*.6);return a}
+function matchBid(id){const j=findJ(id),b=j?.rivalBid;if(!b||S.cash<b.signing)return;signJockey(j,{pct:b.pct,salary:b.salary,bonus:b.bonus,signing:b.signing,years:b.years});save();render();toast(j.name+' stays at Briarwood.')}
 
 /* ---------- Rival ranches at a glance ---------- */
 function rivalsPanel(){return '<div class="panel"><h2>Rival ranches</h2>'+small('Four established ranches race against you all season. Like you, they train their horses, sign and develop jockeys, and breed new horses. They DNA test and heart scan their foals and keep the most promising ones, so their stables improve over time. Their best stallions retire to stud, where you can book them.')+
