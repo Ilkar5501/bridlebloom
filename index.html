@@ -113,7 +113,7 @@ html,body,#app{width:100%;height:100%;margin:0;overflow:hidden;background:#293d3
 .rl-list{display:grid;gap:4px;margin-top:10px}.rl-list div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:6px 8px;background:#efe4c9;font-size:13px}.rl-list span{color:#7a6a4d}
 .cmp-pick .kicker{margin-top:10px}.cmp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cmp-wrap{overflow-x:auto;margin-top:12px}.cmp{border-collapse:collapse;min-width:100%;font-size:13px}.cmp th,.cmp td{border:1px solid #d9caa6;padding:8px;vertical-align:top;text-align:left;min-width:150px}.cmp tr>th:first-child{min-width:110px;background:#efe4c9;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40}.cmp th b{font:16px Georgia,serif}.cmp th button{margin-top:6px}
 @media(max-width:700px){.toolbelt{top:106px;left:8px}.tool span:last-child{display:none}.tool{padding:6px}}
-</style></head>
+.pairs{width:100%;border-collapse:collapse;font-size:13px}.pairs th,.pairs td{padding:8px;border-bottom:1px solid #d9caa6;text-align:left;vertical-align:top}.pairs th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40;background:#efe4c9}.pairs .link{cursor:pointer;text-decoration:underline dotted}</style></head>
 <body><div id="app"></div><div id="toast" role="status"></div><dialog id="dialog"></dialog><script>/* Small integer sprites, shared by the stable ledger and the two animated scenes. */
 (() => {
   const W = 440, H = 198;
@@ -879,7 +879,7 @@ function beginRace(h,j,i,plan){
  if(!h||!fit(h)||meetIssue(h,i)||!j||S.cash<m.fee)return 'Check eligibility and funds before entering.';
  pay('Race entries',-m.fee);if(S.entered?.tick!==S.tick)S.entered={tick:S.tick,races:[]};S.entered.races.push(i);
  const [pace,drive,read]=skills(j),g=distances.indexOf(h.genes[0]),synergy=active(h,traits[9])?1.45:1;
- const talent=(8-4*Math.abs(L-g))+Math.min(10,h.cond/10)+Math.max(0,Math.min(2,(h.mental-10)/5))+Math.min(4,h.bonds[j.id]||0)/2 + (h.sex==='Gelding'?3:0);
+ const talent=(8-4*Math.abs(L-g))+Math.min(10,h.cond/10)+Math.max(0,Math.min(2,(h.mental-10)/5))+bondLevel(h.bonds[j.id]||0)*.8 + (h.sex==='Gelding'?3:0);
  const ageFactor=age(h)>=7?.89**(age(h)-6):age(h)<4?.95:1;
  const base=(64+talent+(h.energy-70)*.10+(pace+drive+read)*.24*synergy+Math.random()*LUCK*(m.handicap?1.6:1)+(active(h,traits[0])?5:0)+(weather()==='Sloppy'&&(g===2||active(h,traits[4]))?4:0)+(weather()==='Fast'&&g===0?2:0)-(h.slump>S.tick?3:0))*ageFactor;
  const edge=traitEdge(h.genes,m,h.broken);const ideal=['Lead early','Even splits','Close late'][g];const tactical=(plan===ideal?3:0)+edge.b;
@@ -901,7 +901,7 @@ function settle(r){let sorted=r.runners.slice().sort((a,b)=>a.finish-b.finish),p
  if(h.bonds[j.id]>=5)clue=active(h,traits[1])?'Your jockey felt another gear in the final furlong.':'Your jockey noticed the same rhythm as in morning workouts.';
  if(h.suspect&&active(h,h.suspect)){notice(h,h.suspect,'');clue=suspectClue(h)}raceSigns(h,m.len,r.plan,m);
  if(Math.random()<(.045+(age(h)>6?.035:0))*(h.genes.includes('Shelly Feet')?1.7:1)/(1+Math.max(-.4,(snd(h)-30)/40)+S.vet+S.barn*.2+skills(j)[2]/8+(active(h,traits[3])&&age(h)<7?2:0))){h.injury=S.tick+Math.max(2,4-S.vet);h.sound=Math.max(0,snd(h)-10);clue+=' A sore leg needs rest. Swimming can speed up the recovery.';if(h.genes.includes('Shelly Feet')&&Math.random()<.6)notice(h,'Shelly Feet','had thin, brittle hoof walls when the farrier checked the sore foot')}
- h.notes.unshift(clue);h.races=(h.races||[]).concat([{t:S.tick,i:r.i,pos,n:sorted.length,gross,rating:Math.round(r.runners[0].base)}]).slice(-80);afterRace(sorted);raceAch(r,sorted,pos,h,j,m);S.result={cost:r.cost,teach:firstLesson('purse'),factors:r.factors,field:r.runners.map(a=>({name:a.name,coat:a.coat,marking:a.marking,fraction:1})),name:m.name,hid:h.id,pos,gross,net,clue,repGain:pos===1?m.repGain:0,sorted:sorted.map(a=>({name:a.name,ranch:a.ranch||'',time:a.finish,player:!!a.player}))};S.race=null;note(h.name+' finished '+ORD[pos-1]+' in '+m.name+' and brought home '+money(net)+'.');Music.sfx(pos===1?'win':pos<=3?'place':'lose');save()}
+ h.notes.unshift(clue);h.races=(h.races||[]).concat([{t:S.tick,i:r.i,pos,n:sorted.length,gross,jid:j.id,rating:Math.round(r.runners[0].base)}]).slice(-80);afterRace(sorted);raceAch(r,sorted,pos,h,j,m);S.result={cost:r.cost,teach:firstLesson('purse'),factors:r.factors,field:r.runners.map(a=>({name:a.name,coat:a.coat,marking:a.marking,fraction:1})),name:m.name,hid:h.id,pos,gross,net,clue,repGain:pos===1?m.repGain:0,sorted:sorted.map(a=>({name:a.name,ranch:a.ranch||'',time:a.finish,player:!!a.player}))};S.race=null;note(h.name+' finished '+ORD[pos-1]+' in '+m.name+' and brought home '+money(net)+'.');Music.sfx(pos===1?'win':pos<=3?'place':'lose');save()}
 </script><script>'use strict';
 const $=s=>document.querySelector(s), app=$('#app'), dialog=$('#dialog');
 let page=S.race?'Race day':'Overview',drawer=false,workRider=0,meet=0,rider=0,runner=0,plan='Even splits',mare=0,sire=0,clock=0,last=0,paint=0,toastTimer,dialogHorse=0;
@@ -1273,7 +1273,7 @@ const GL={
  'Front runner':'Likes to take the lead early and hold it.',
  'Patient closer':'Saves the horse’s energy, then makes a late charge. Adds a little extra speed at the finish.',
  Tactician:'Reads the race well and adapts to whatever happens.',
- partnership:'Horses and jockeys get better together. Every 5 races as a pair adds a small bonus, up to 3 levels.',
+ partnership:'Horses and jockeys get better together. Every 5 races as a pair adds a level, up to 3 levels (+0.8 race rating per level).',
  energy:'Racing and training use energy, and horses get some back every week. A horse needs at least 30% energy to race.',
  fitness:'Built by workouts and races. Every 10 points adds about 1 to the horse’s race rating, up to 100. Many traits only start working once a horse is fit enough.',
  manners:'How calm and well-behaved a horse is, built by early handling and gate schooling. Calm-mind traits need 10.',
@@ -1333,8 +1333,8 @@ function termsLine(t,full){return '<div class="terms">'+(t.pct?'<span>'+tip('Pri
 function bookRide(id){rider=id;go('Race day')}
 function jockeyCard(j){
  const c=j.contract,yours=c?.team==='you',wk=c?Math.max(0,c.ends-S.tick):0,race=j.kind==='race';
- let body='',acts='';
- if(yours){const a=wk<=8?(j.ask||(j.ask=extAsk(j))):null,b=j.rivalBid;body=termsLine(c)+small(wk<=8?'<b>Contract ends in '+wk+' week'+(wk===1?'':'s')+'.</b> Their agent has sent terms for an extension:':'Contract runs '+wk+' more weeks. You can extend it once 8 weeks are left.')+(a?'<div class="posted"><b>Extension terms</b>'+termsLine(a,true)+'</div>':'')+(b?'<div class="posted rival-bid"><b>'+farms[b.team]+' has offered</b>'+termsLine(b,true)+small('Match it and they stay. If you don’t, they leave for '+farms[b.team]+' when this contract ends.')+'</div>':'');acts=(wk<=8?action('Negotiate extension','negotiate('+j.id+')','primary small',S.tick<j.cool?'Not talking again for '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.':'')+(b?action('Match offer · '+money(b.signing)+' up front','matchBid('+j.id+')','small primary',S.cash<b.signing?'Not enough cash for the signing bonus.':''):''):'')+(race?button('Book for a race','bookRide('+j.id+')','small'):'')+button('Release','releaseAsk('+j.id+')','small')}
+ let body='',acts='';const pairs=race&&yours?pairsOf(j).length:0;
+ if(yours){const a=wk<=8?(j.ask||(j.ask=extAsk(j))):null,b=j.rivalBid;body=termsLine(c)+small(wk<=8?'<b>Contract ends in '+wk+' week'+(wk===1?'':'s')+'.</b> Their agent has sent terms for an extension:':'Contract runs '+wk+' more weeks. You can extend it once 8 weeks are left.')+(a?'<div class="posted"><b>Extension terms</b>'+termsLine(a,true)+'</div>':'')+(b?'<div class="posted rival-bid"><b>'+farms[b.team]+' has offered</b>'+termsLine(b,true)+small('Match it and they stay. If you don’t, they leave for '+farms[b.team]+' when this contract ends.')+'</div>':'');acts=(pairs?button('Horse partnerships ('+pairs+')','partnerships('+j.id+')','small'):'')+(wk<=8?action('Negotiate extension','negotiate('+j.id+')','primary small',S.tick<j.cool?'Not talking again for '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.':'')+(b?action('Match offer · '+money(b.signing)+' up front','matchBid('+j.id+')','small primary',S.cash<b.signing?'Not enough cash for the signing bonus.':''):''):'')+(race?button('Book for a race','bookRide('+j.id+')','small'):'')+button('Release','releaseAsk('+j.id+')','small')}
  else{const a=j.ask||(j.ask=askFor(j));body='<div class="posted"><b>Posted contract</b>'+termsLine(a,true)+'</div>'+(race?small('No contract needed for a single race: book them at the race entry desk and they keep '+jFee(j)+'% of any prize money.'):'');acts=action('Make a contract offer','negotiate('+j.id+')','primary small',S.tick<j.cool?'Not talking again for '+(j.cool-S.tick)+' week'+(j.cool-S.tick===1?'':'s')+'.':'')+(race?button('Book for one race','bookRide('+j.id+')','small'):'')}
  const rec=race?Math.round(winRate(j)*100)+'% win rate · '+j.wins.toLocaleString()+' wins from '+j.rides.toLocaleString()+' career rides · about '+ridesPerYear(j).toLocaleString()+' rides a year':j.rides.toLocaleString()+' workouts led in their career';
  return '<div class="panel jcard"><div class="row"><div><b class="jname">'+j.name+'</b><div class="sub">'+(race?tip(j.style,j.style):tip('Stable rider','exercise'))+' · age '+jAge(j)+' · '+jLabel(j)+'</div></div>'+badge(yours?'Your rider':'Free agent',yours?'gold':'green')+'</div>'+jStats(j)+
@@ -1868,6 +1868,17 @@ function toolbelt(){const p=S.nbPos;return '<div class="toolbelt">'+'<button cla
 })();
 // Clicking outside a dialog closes it.
 dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeModal()});
+
+/* ---------- Jockey–horse partnerships ---------- */
+const bondLevel=n=>Math.min(3,Math.floor(n/5));
+function pairsOf(j){return S.horses.filter(h=>(h.bonds?.[j.id]||0)>0&&['ranch','memorial','sold'].includes(h.owner)).sort((a,b)=>(b.owner==='ranch')-(a.owner==='ranch')||b.bonds[j.id]-a.bonds[j.id])}
+function partnerships(id){
+ const j=findJ(id);if(!j)return;const ps=pairsOf(j);
+ const pips=n=>'<span class="pips">'+[0,1,2].map(i=>'<i class="'+(i<n?'on':'')+'"></i>').join('')+'</span>';
+ const rows=ps.map(h=>{const n=h.bonds[j.id],lv=bondLevel(n),log=(h.races||[]).filter(x=>x.jid===j.id),w=log.filter(x=>x.pos===1).length,where=h.owner==='ranch'?'':h.owner==='sold'?' · sold':' · memorial';
+  return '<tr><td>'+(h.owner==='ranch'?'<b class="link" onclick="profile('+h.id+')">'+h.name+'</b>':'<b>'+h.name+'</b>')+'<div class="sub">'+age(h)+' yr · '+h.sex+where+'</div></td><td>'+n+'</td><td>'+(log.length?w+' of '+log.length:'—')+'</td><td>'+pips(lv)+' '+lv+'/3<div class="sub">'+(lv?'+'+(lv*.8).toFixed(1)+' rating':'No bonus yet')+'</div></td><td>'+(lv<3?(5*(lv+1)-n)+' more':'Maxed')+'</td></tr>'}).join('');
+ modal('Horse partnerships · '+j.name,small('Every 5 races a horse and jockey run together adds a partnership level, up to 3. Each level adds 0.8 to the horse’s race rating when this jockey rides it. Wins together are counted from races recorded in the race log.')+
+  '<div class="cmp-wrap"><table class="pairs"><tr><th>Horse</th><th>Races together</th><th>Wins together</th><th>Level</th><th>Next level</th></tr>'+rows+'</table></div>')}
 
 /* ---------- Rival ranches at a glance ---------- */
 function rivalsPanel(){return '<div class="panel"><h2>Rival ranches</h2>'+small('Four established ranches race against you all season. Like you, they train their horses, sign and develop jockeys, and breed new horses. They DNA test and heart scan their foals and keep the most promising ones, so their stables improve over time. Their best stallions retire to stud, where you can book them.')+
