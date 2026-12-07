@@ -896,7 +896,7 @@ function stepRace(dt){let r=S.race;if(!r||r.paused)return;dt*=r.speed;let m=meet
  if(r.runners.every(a=>a.finish))(r.watch?settleWatch:settle)(r)}
 function settle(r){let sorted=r.runners.slice().sort((a,b)=>a.finish-b.finish),pos=sorted.findIndex(a=>a.player)+1,h=H(r.hid),j=S.jockeys.find(j=>j.id===r.jid),m=meets[r.i];
  let gross=Math.round(m.purse*(PAY[pos-1]||0)),net=gross-Math.round(gross*(r.pct??10)/100)-(pos===1?(r.bonus||0):0);pay('Purses',net);S.gross+=gross;h.earn+=gross;h.starts++;h.wins+=+(pos===1);S.wins+=+(pos===1);if(pos===1){h.prestige+=m.prestige;const rep0=S.rep;S.rep+=m.repGain;repUnlocks(rep0);h.cups=(h.cups||0)+(m.cup||0);(h.mw=h.mw||{})[r.i]=(h.mw[r.i]||0)+1;h.yw=h.yw||{};(h.yw[year()]=h.yw[year()]||[]).push(r.i)}else{if(!active(h,traits[8]))h.slump=S.tick+2;if(h.genes.includes('Alpha')&&!h.broken){if(active(h,traits[8])&&Math.random()<.5)h.notes.unshift('Shrugged off the defeat with its fire intact.');else{h.broken=true;h.ev=h.ev||{};h.ev.Alpha=3;note(h.name+' lost a race and lost '+pr(h)+' fire with it. '+cap(pr(h))+' competitive spirit is broken for good.')}}}
- h.energy=Math.max(0,h.energy-30-m.len*5-(m.tier===2&&!h.genes.includes('Good Traveler')?5:0));h.cond+=age(h)<=3?12:8;h.raced=S.tick;h.bonds[j.id]=(h.bonds[j.id]||0)+1;j.rides++;if(pos===1)j.wins++;else if(pos<=3)j.places++;gainXp(j,pos===1?.2:.12);
+ h.energy=Math.max(0,h.energy-30-m.len*5-(m.tier===2&&!h.genes.includes('Good Traveler')?5:0));h.cond=Math.min(100,h.cond+(age(h)<=3?12:8));h.raced=S.tick;h.bonds[j.id]=(h.bonds[j.id]||0)+1;j.rides++;if(pos===1)j.wins++;else if(pos<=3)j.places++;gainXp(j,pos===1?.2:.12);
  let clue=r.runners[0].early>0?'Broke sharply and took an early position.':'Settled behind the pace through the opening bend.';
  if(h.bonds[j.id]>=5)clue=active(h,traits[1])?'Your jockey felt another gear in the final furlong.':'Your jockey noticed the same rhythm as in morning workouts.';
  if(h.suspect&&active(h,h.suspect)){notice(h,h.suspect,'');clue=suspectClue(h)}raceSigns(h,m.len,r.plan,m);
@@ -1648,7 +1648,7 @@ function raceAch(r,sorted,pos,h,j,m){
  if(m.cup){const count={};for(const x of S.horses)if(majorWins(x)>0){let c=x;for(let d=0;d<8;d++){const sire=H(c.parents?.[1]);if(!sire)break;count[sire.id]=(count[sire.id]||0)+1;c=sire}}if(Object.values(count).some(n=>n>=3))award('house')}
  const dam=H(h.parents?.[0]);if(dam&&dam.sex==='Mare'){const foals=S.horses.filter(x=>x.parents?.length===2&&x.parents[0]===dam.id);if(foals.length>=4&&foals.every(x=>x.wins>0))award('matriarch')}}
 function sweepAch(){
- if(S.slot==null||!S.horses)return;
+ if(S.slot==null||!S.horses)return;for(const h of S.horses)if(h.cond>100)h.cond=100;
  const mineH=S.horses.filter(h=>['ranch','memorial'].includes(h.owner));
  S.coatsOwned=S.coatsOwned||[];for(const h of herd())if(!S.coatsOwned.includes(h.coat))S.coatsOwned.push(h.coat);
  if(mineH.some(h=>h.genes.slice(1).filter(t=>proven(h,t)).length>=4))award('fullhouse');
@@ -1729,7 +1729,7 @@ function train(h,type,j){
   if(type==='swim'){h.cond+=gain*.5*young;h.sound=Math.min(100,h.sound+gain*.4);if(h.injury>S.tick){h.injury--;hint='Swam laps in the pool. The sore leg is mending faster.'}else hint='Swam laps in the pool. Fit, and easy on the legs.'}
   if(type==='gate'||type==='handling'){h.mental+=gain*(type==='handling'||age(h)<=2?1:.5);hint=type==='gate'?'Walked into the gate calmly and broke away cleanly.':'Settled under a familiar hand.'}
   if(j){j.rides++;gainXp(j,.05);if(j.loadTick!==S.tick){j.loadTick=S.tick;j.load=0}j.load++}}
- h.notes.unshift(hint);return hint}
+ h.cond=Math.min(100,h.cond);h.notes.unshift(hint);return hint}
 function trainButtons(h){
  const id=h.id;return '<div class="train-grid">'+Object.entries(TRAININGS).filter(([k])=>k!=='handling'||age(h)<=2).map(([k,T])=>'<button class="train-opt'+(trainWhy(h,k)?' off':'')+'" onclick="doTrain('+id+',\''+k+'\')"'+(trainWhy(h,k)?' disabled':'')+' data-tip="'+T.desc+(trainWhy(h,k)?' — '+trainWhy(h,k):'')+'"><b>'+T.name+'</b><span>'+(T.energy>0?'−'+T.energy+'% energy':'+'+(-T.energy)+'% energy')+(T.spec?' · '+T.spec:'')+'</span></button>').join('')+'</div>'}
 
