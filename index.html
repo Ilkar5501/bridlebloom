@@ -113,7 +113,28 @@ html,body,#app{width:100%;height:100%;margin:0;overflow:hidden;background:#293d3
 .rl-list{display:grid;gap:4px;margin-top:10px}.rl-list div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:6px 8px;background:#efe4c9;font-size:13px}.rl-list span{color:#7a6a4d}
 .cmp-pick .kicker{margin-top:10px}.cmp-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.cmp-wrap{overflow-x:auto;margin-top:12px}.cmp{border-collapse:collapse;min-width:100%;font-size:13px}.cmp th,.cmp td{border:1px solid #d9caa6;padding:8px;vertical-align:top;text-align:left;min-width:150px}.cmp tr>th:first-child{min-width:110px;background:#efe4c9;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40}.cmp th b{font:16px Georgia,serif}.cmp th button{margin-top:6px}
 @media(max-width:700px){.toolbelt{top:106px;left:8px}.tool span:last-child{display:none}.tool{padding:6px}}
-.pairs{width:100%;border-collapse:collapse;font-size:13px}.pairs th,.pairs td{padding:8px;border-bottom:1px solid #d9caa6;text-align:left;vertical-align:top}.pairs th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40;background:#efe4c9}.pairs .link{cursor:pointer;text-decoration:underline dotted}.rl-list{max-height:168px;overflow-y:auto;padding-right:4px;overscroll-behavior:contain}.rl-list div{flex:none}</style></head>
+.pairs{width:100%;border-collapse:collapse;font-size:13px}.pairs th,.pairs td{padding:8px;border-bottom:1px solid #d9caa6;text-align:left;vertical-align:top}.pairs th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#6a5a40;background:#efe4c9}.pairs .link{cursor:pointer;text-decoration:underline dotted}.rl-list{max-height:168px;overflow-y:auto;padding-right:4px;overscroll-behavior:contain}.rl-list div{flex:none}
+.set-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;border-bottom:1px solid #d9caa6}.set-row div{display:flex;gap:6px;flex-wrap:wrap}
+body.reduce-motion *,body.reduce-motion *::before,body.reduce-motion *::after{transition:none!important;animation:none!important}
+.rl-w{fill:#c9962b;background:#c9962b}.rl-p{fill:#4d7a52;background:#4d7a52}.rl-o{fill:#9a8a6a;background:#9a8a6a}
+body.cb .rl-w{fill:#e69f00;background:#e69f00}body.cb .rl-p{fill:#0072b2;background:#0072b2}body.cb .rl-o{fill:#999;background:#999}
+.diff-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}.diff-card{display:flex;flex-direction:column;gap:6px;text-align:left;padding:14px;background:#f4ead2;border:2px solid #c7b58d;cursor:pointer;color:#3a3124}.diff-card:hover{border-color:#3d6544;background:#efe4c9}.diff-card b{font:20px Georgia,serif}.diff-card span{font-size:13px}.diff-card small{color:#7a5a24;font-weight:700}
+.staff-role{padding:6px 0 10px;border-bottom:1px solid #d9caa6}.staff-role .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0}
+.todo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px;margin:6px 0;background:#f4ead2;border-left:4px solid #c7b58d;font-size:14px}.todo-event{border-left-color:#b9603a;background:#f6e2d4}.todo-race{border-left-color:#3d6544}.todo-sale{border-left-color:#c9962b}.todo button{flex:none}
+.goal{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #d9caa6}.goal .bar{width:110px;flex:none}.goal.done b{color:#3d6544}
+.tool-badge{font-style:normal;background:#b9603a;color:#fff;border-radius:9px;padding:0 6px;font-size:11px;margin-left:2px}
+.week-more{min-width:38px;padding-left:10px!important;padding-right:10px!important;margin-left:4px}
+.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin-top:10px}.award{padding:12px;background:#efe4c9;border:2px solid #d9caa6}.award span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#7a6a4d}.award b{display:block;font:17px Georgia,serif;margin:3px 0}.award small{color:#7a6a4d}.award.mine{border-color:#c9962b;background:#f7e6b5}
+.plan tr.blocked td{opacity:.55}.plan td{font-size:13px}
+.herd{border-collapse:collapse;font-size:13px;min-width:860px;width:100%}.herd th,.herd td{padding:7px 6px;border-bottom:1px solid #d9caa6;text-align:left;vertical-align:top}.herd th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#6a5a40;background:#efe4c9;white-space:nowrap}.herd th.sortable{cursor:pointer}.herd .link{cursor:pointer;text-decoration:underline dotted}.herd select{padding:4px;font-size:12px}.herd .yes{color:#3d6544}.neg-t{color:#9a3d24;font-weight:700}.sub-cell{font-size:12px;color:#6a5a40;max-width:150px}
+.ped-wrap{overflow-x:auto;margin:8px 0}.ped{display:grid;grid-template-columns:repeat(3,minmax(150px,1fr));gap:8px;min-width:520px}.ped-col{display:flex;flex-direction:column;justify-content:space-around;gap:6px}
+.ped-node{padding:7px 9px;background:#f7efdc;border:2px solid #d9caa6;font-size:12px;line-height:1.3}.ped-node[role=button]{cursor:pointer}.ped-node[role=button]:hover{border-color:#8a6a3a}.ped-node b{display:block;font-size:13px}.ped-node small{color:#8a7a5a}.ped-node.empty{color:#aa9a7a;background:transparent;border-style:dashed}.ped-node.shared{border-color:#b9603a;background:#f6e2d4}
+.ped-tr{display:flex;flex-wrap:wrap;gap:3px;margin-top:4px}.ped-tr i{font-style:normal;font-size:10px;padding:1px 5px;background:#e9d9ae;color:#5a4320}
+.due{font-size:12px;font-weight:700;color:#3d6544;white-space:nowrap}
+.tipcard{position:fixed;left:16px;bottom:160px;max-width:300px;z-index:50;padding:12px 14px;background:#fffaf0;border:2px solid #3d6544;box-shadow:0 4px 0 #2f3f33;font-size:13px;color:#3a3124}.tipcard p{margin:6px 0 10px}
+.co-box{margin-top:12px;padding:10px;border:2px dashed #c7b58d}.co-row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}.co-row select{padding:6px;font-size:13px;max-width:100%}
+@media(max-width:700px){.tipcard{left:8px;right:8px;max-width:none;bottom:calc(var(--navh,150px) + 8px)}#app .tool span:not(.tool-ico){display:none}#app .calendar .week:not(.week-more){grid-column:1}#app .calendar .week-more{grid-column:2;margin-left:0;min-width:34px}}
+</style></head>
 <body><div id="app"></div><div id="toast" role="status"></div><dialog id="dialog"></dialog><script>/* Small integer sprites, shared by the stable ledger and the two animated scenes. */
 (() => {
   const W = 440, H = 198;
@@ -584,7 +605,7 @@ const elsewhere=k=>S.jockeys.filter(j=>!j.retired&&j.contract&&j.contract.team!=
 const LODGING=4,RIDER_LOAD=4;
 const riderRooms=()=>S.barn+1, overRooms=k=>Math.max(0,mine(k).length-riderRooms());
 function lodging(){return (overRooms('race')+overRooms('exercise'))*LODGING}
-function weeklyWages(){return mine().reduce((n,j)=>n+j.contract.salary/16,0)+lodging()}
+function weeklyWages(){return mine().reduce((n,j)=>n+j.contract.salary/16,0)+lodging()+staffWages()}
 function rideTerms(j){return j.contract?.team==='you'?{pct:j.contract.pct,bonus:j.contract.bonus,own:true}:{pct:jFee(j),bonus:0,own:false}}
 // Experience turns into skill points slowly: fastest for young, high-growth riders, and not at all past 37.
 function gainXp(j,amount){
@@ -674,6 +695,8 @@ function readSlot(i){try{const d=JSON.parse(localStorage.getItem(slotKey(i)));re
 function save(){if(S?.slot==null)return;try{S.saved=Date.now();localStorage.setItem(slotKey(S.slot),JSON.stringify(S));saveOK=true}catch{saveOK=false}}
 
 /* ---------- Rival racing: four established ranches that train, hire, breed and test, plus one-off local entrants ---------- */
+const DIFF={casual:{name:'Casual',cash:4000,purse:1.25,upkeep:.85,rival:-2,blurb:'Bigger purses, cheaper upkeep and softer rivals. For learning the ropes.'},standard:{name:'Standard',cash:3000,purse:1,upkeep:1,rival:0,blurb:'The intended balance: competitive, with room to grow.'},hard:{name:'Hard',cash:2400,purse:.85,upkeep:1.15,rival:2,blurb:'Smaller purses, higher costs and tougher rivals. Every decision counts.'}};
+const diffK=k=>(DIFF[S?.diff]||DIFF.standard)[k];
 const LUCK=17;                         // race-day luck: how much a horse can over- or under-perform
 const RIVAL_TIER=[65,67.5,70,72.5,75.5,76,76.5,77,77.5];    // starting ability: four home ranches (Bramble → Alder Crown), then five international stables
 const intlFarms=[['Haras de Valmont','France'],['Kilbrack House','Ireland'],['Al Noor Stables','UAE'],['Wattle Creek Lodge','Australia'],['Hoshino Farm','Japan']];
@@ -712,7 +735,7 @@ function initRivals(){
 function addIntl(){for(let f=4;f<9;f++)for(const len of [1,2,pick([1,2])])S.rivals.push(newRival(f,false,len))}
 function smallEntrant(i){
  const m=meets[i],L=m.len,len=Math.random()<.55?L:Math.max(0,Math.min(2,L+pick([-1,1])));
- return {name:newName(),ranch:pick(smallRanches),small:true,coat:pick(coats),marking:Math.random()<.5,len,genes:[distances[len]],fit:30,born:S.tick-rint(3,7)*16,core:[66,67.5,69][m.diff]+rnd(0,5),jk:rnd(1.5,3),starts:rint(3,25),wins:rint(0,3)}}
+ return {name:newName(),ranch:pick(smallRanches),small:true,coat:pick(coats),marking:Math.random()<.5,len,genes:[distances[len]],fit:30,born:S.tick-rint(3,7)*16,core:(m.maiden?63:[66,67.5,69][m.diff])+rnd(0,5),jk:rnd(1.5,3),starts:m.maiden?rint(0,6):rint(3,25),wins:m.maiden?0:rint(0,3)}}
 // Each ranch puts its best available contracted jockeys on its horses; local entrants use local riders.
 const ranchJockeys=f=>S.jockeys.filter(j=>!j.retired&&j.kind==='race'&&j.contract&&j.contract.team===f).sort((a,b)=>jStat(b)-jStat(a));
 // Visiting horses for national and international races.
@@ -726,7 +749,7 @@ function buildField(i){
  const draw=(pool,n,w)=>{pool=pool.slice();while(picked.length<n&&pool.length){const ws=pool.map(w),tot=ws.reduce((a,b)=>a+b,0);let x=Math.random()*tot,k=0;while(k<ws.length-1&&(x-=ws[k])>0)k++;picked.push(pool[k]);pool.splice(k,1)}};
  let size=4;
  if(m.tier===0){const n=Math.min(4,[1,2,3][m.diff]+(S.rep>=[3,6,10][m.diff]?1:0)+(Math.random()<.35?1:0)),wt=[[3,2,1,.3],[1,2,3,2],[.3,1,3,4]][m.diff];
-  draw(S.rivals.filter(r=>r.farm<4&&avail(r)&&(!r.star||m.diff>0)),n,r=>wt[r.farm]*(r.len===L?3:.6)*(r.star?(m.diff===2?3:1.2):1))}
+  draw(S.rivals.filter(r=>r.farm<4&&avail(r)&&(!r.star||m.diff>0)&&(!m.maiden||r.wins===0)),m.maiden?Math.min(n,2):n,r=>wt[r.farm]*(r.len===L?3:.6)*(r.star?(m.diff===2?3:1.2):1))}
  else if(m.tier===1){size=6;draw(S.rivals.filter(r=>r.farm<4&&avail(r)),4,r=>[.4,1,2.5,4][r.farm]*(r.len===L?3:.7)*(r.star?4:1))}
  else{size=m.size||7;draw(S.rivals.filter(r=>r.farm>=4&&avail(r)),size-2,r=>r.len===L?3:.7);draw(S.rivals.filter(r=>r.farm<4&&avail(r)&&(r.star||r.farm===3)),picked.length+1,r=>(r.star?4:1)*(r.len===L?3:.5))}
  picked.forEach(r=>r.entered=S.tick);
@@ -739,7 +762,7 @@ function todaysField(i){
 const entryHorse=e=>e.rid?S.rivals.find(r=>r.id===e.rid)||e:e;
 const entryJockey=e=>e.jid?S.jockeys.find(j=>j.id===e.jid):null;
 function entryJk(e,r){const j=entryJockey(e),base=j?(j.pace+j.drive+j.read)*.24:(r.jk??2.6);return base*((r.genes||[]).includes('Jockey’s Favorite')?1.45:1)}
-function rivalPower(e,i,r){const g=r.genes||[];return r.core+Math.min(10,(r.fit??30)/10)-1+(8-4*Math.abs(meets[i].len-r.len))+entryJk(e,r)+(g.includes('Big Heart')&&(r.fit??30)>=40?5:0)+(g.includes('Clean Gait')&&weather()==='Sloppy'?4:0)+traitEdge(g,meets[i],r.broken).b}
+function rivalPower(e,i,r){const g=r.genes||[];return r.core+diffK('rival')+Math.min(10,(r.fit??30)/10)-1+(8-4*Math.abs(meets[i].len-r.len))+entryJk(e,r)+(g.includes('Big Heart')&&(r.fit??30)>=40?5:0)+(g.includes('Clean Gait')&&weather()==='Sloppy'?4:0)+traitEdge(g,meets[i],r.broken).b}
 function rivalRunner(e,i){
  const r=entryHorse(e),plan=Math.random()<.8?r.len:rint(0,2);
  const base=(rivalPower(e,i,r)+Math.random()*LUCK*(meets[i].handicap?1.6:1)+(plan===r.len?3:0))*rivalAgeF(r);
@@ -748,10 +771,10 @@ function rivalRunner(e,i){
 function rivalStrength(e,i){const r=entryHorse(e);return (rivalPower(e,i,r)+3)*rivalAgeF(r)}
 function playerStrength(h,j,i){if(!h||h.read==null)return null;const a=age(h),ageF=a>=7?.89**(a-6):a<4?.95:1;return (64+Math.min(10,h.cond/10)+(h.energy-70)*.1+(8-4*Math.abs(meets[i].len-h.read))+(j?(j.pace+j.drive+j.read)*.24:0)+3+(h.sex==='Gelding'?3:0))*ageF}
 const stars=v=>{const n=v==null?0:v<74?1:v<77.5?2:v<81?3:v<85?4:5;return n?'★'.repeat(n)+'☆'.repeat(5-n):'?'};
-function afterRace(sorted){
+function afterRace(sorted,mi){
  for(const [k,a] of sorted.entries()){
   if(a.jid){const j=S.jockeys.find(x=>x.id===a.jid);if(j){j.rides++;if(!k)j.wins++;else if(k<3)j.places++;gainXp(j,.1)}}
-  if(!a.rid)continue;const r=S.rivals.find(x=>x.id===a.rid);if(r){r.starts++;if(!k)r.wins++;else if(r.genes?.includes('Alpha')&&!r.broken){r.broken=true;r.alphaRun=0}
+  if(!a.rid)continue;const r=S.rivals.find(x=>x.id===a.rid);if(r){r.starts++;if(!k)r.wins++;if(mi!=null){const y=year();(r.yp=r.yp||{})[y]=(r.yp[y]||0)+racePts(mi,k+1)}else if(r.genes?.includes('Alpha')&&!r.broken){r.broken=true;r.alphaRun=0}
  if(r.broken&&!k&&++r.alphaRun>=3){r.broken=false;r.alphaRun=0}r.fit=Math.min(fitCap(r),(r.fit??30)+2);r.rest=S.tick+1+(Math.random()<.5?1:0)}}
  }
 // Foals inherit their parents' traits the same way yours do.
@@ -780,7 +803,7 @@ function rivalsWeek(){
  if(!S.rivals)return;
  for(const r of S.rivals)if(r.broken&&r.genes?.includes('Unshakeable')&&Math.random()<.5){r.broken=false;r.alphaRun=0}
  if(week()===1){testRivalStuds();}
- if(week()===1)for(const r of S.rivals){r.starts+=rint(1,3);if(Math.random()<Math.min(.45,Math.max(.05,(r.core-60)/40)))r.wins++;
+ if(week()===1)for(const r of S.rivals){r.starts+=rint(1,3);if(Math.random()<Math.min(.45,Math.max(.05,(r.core-60)/40))){r.wins++;const y=year();(r.yp=r.yp||{})[y]=(r.yp[y]||0)+10*(r.farm>=4?3:1)}
   r.fit=rivalAge(r)>=7?Math.max(15,(r.fit??30)-3):Math.min(fitCap(r),(r.fit??30)+rnd(4,8))}
  if(S.tick%16===0){
   S.ranchProg=S.ranchProg.map((p,f)=>Math.min(5,p+rnd(0,.4+Math.min(f,4)*.08)));
@@ -803,7 +826,7 @@ try{const old=localStorage.getItem('bridle-bloom-v1');if(old&&![0,1,2].some(read
 fresh();
 function migrate(){
 if(S.priceEdition!==2){for(const e of S.log)e.s=e.s.replace(/\$([\d,]+)/g,(_,n)=>money(Number(n.replace(/,/g,''))));S.priceEdition=2;}
-S.pens??=0;seedRumor();if(!S.rivals)initRivals();if(!S.toughRivals){S.toughRivals=1;for(const r of S.rivals){r.fit=Math.max(r.fit??30,(r.farm<4?40+r.farm*8:80)+(r.star?12:0));if(r.farm>=4||r.star){const have=r.genes.slice(1).filter(t=>!NEG_TRAITS.includes(t)&&t!=='Alpha');if(have.length<2)r.genes=[r.genes[0],...new Set([...have,...strongTraits(2)])].slice(0,5)}}S.fieldCache=null}if(!S.rivals.some(r=>r.farm>=4))addIntl();while((S.ranchProg??=[]).length<9)S.ranchProg.push(0);S.ranchProg??=[0,0,0,0];for(const r of S.rivals){r.genes??=[distances[r.len],...randomTraits()];r.fit??=25+r.farm*5;r.sex??=pick(['Stallion','Mare']);r.peak??=r.core;r.base??=r.core}testRivalStuds();for(const h of S.horses)if(h.evidence){h.ev={...h.ev,[h.suspect]:h.evidence};delete h.evidence}if(!S.jockeys){initJockeys();delete S.riders;delete S.contract}S.horses.forEach(appearanceGenes);save();
+S.pens??=0;S.diff??='standard';if(!S.staff)S.staff={trainer:null,farrier:null,vet:S.vet>0?{id:++S.seq,role:'vet',name:'Dr. '+pick(lastNames),skill:2+S.vet*3,wage:6+(2+S.vet*3)*3,since:S.tick}:null};seedRumor();if(!S.rivals)initRivals();if(!S.toughRivals){S.toughRivals=1;for(const r of S.rivals){r.fit=Math.max(r.fit??30,(r.farm<4?40+r.farm*8:80)+(r.star?12:0));if(r.farm>=4||r.star){const have=r.genes.slice(1).filter(t=>!NEG_TRAITS.includes(t)&&t!=='Alpha');if(have.length<2)r.genes=[r.genes[0],...new Set([...have,...strongTraits(2)])].slice(0,5)}}S.fieldCache=null}if(!S.rivals.some(r=>r.farm>=4))addIntl();while((S.ranchProg??=[]).length<9)S.ranchProg.push(0);S.ranchProg??=[0,0,0,0];for(const r of S.rivals){r.genes??=[distances[r.len],...randomTraits()];r.fit??=25+r.farm*5;r.sex??=pick(['Stallion','Mare']);r.peak??=r.core;r.base??=r.core}testRivalStuds();for(const h of S.horses)if(h.evidence){h.ev={...h.ev,[h.suspect]:h.evidence};delete h.evidence}if(!S.jockeys){initJockeys();delete S.riders;delete S.contract}S.horses.forEach(appearanceGenes);save();
 }
 migrate();
 function skills(j){return [j.pace||1,j.drive||1,j.read||1]}
@@ -821,7 +844,7 @@ function active(h,t){if(!h.genes.includes(t))return false;if(distances.includes(
 function fit(h){return age(h)>=2&&age(h)<=9&&!h.rested&&!h.listed&&h.chore!==S.tick&&!h.preg&&h.injury<=S.tick&&h.raced!==S.tick&&h.energy>=30}
 function breedable(h){return age(h)>=3&&age(h)<=20&&!h.preg&&h.sex!=='Gelding'&&h.injury<=S.tick}
 function breedIssue(m,s){if(!m||!s)return 'Choose an eligible mare and stallion.';if(!breedable(m)||!breedable(s))return 'This pairing is unavailable.';let id=shared(m,s);if(id)return 'These two are related through '+H(id).name+'. Choose an unrelated pair.';if(s.owner==='rival'&&S.rep<s.farm*2)return 'Requires '+s.farm*2+' reputation. You have '+S.rep+'.';if(herd().length+reserved()>=capacity())return 'Stalls committed: '+(herd().length+reserved())+'/'+capacity()+' ('+reserved()+' reserved for foals). Expand the stable or sell a horse before breeding.';if(S.cash<(s.owner==='rival'?fee(s):HOME_COVER))return 'Insufficient funds.';return ''}
-function breed(m,s){let issue=breedIssue(m,s);if(issue)return issue;pay('Breeding',-(s.owner==='rival'?fee(s):HOME_COVER));if(Math.random()<.09/(S.vet+1)*(1-.22*(S.pens||0))){note('A breeding attempt did not lead to a pregnancy.');return 'No pregnancy this time. You can try again.'}m.preg={sire:s.id,due:S.tick+12};note(m.name+' is expecting a foal by '+s.name+'.');for(const x of [m,s])if(x.owner==='ranch'&&Math.random()<.03){x.injury=S.tick+2;note(x.name+' was hurt during the breeding and needs two weeks of rest.')}return 'A foal is due in three seasons.'}
+function breed(m,s){let issue=breedIssue(m,s);if(issue)return issue;pay('Breeding',-(s.owner==='rival'?fee(s):HOME_COVER));if(Math.random()<.09/(vetPow()+1)*(1-.22*(S.pens||0))){note('A breeding attempt did not lead to a pregnancy.');return 'No pregnancy this time. You can try again.'}m.preg={sire:s.id,due:S.tick+12};note(m.name+' is expecting a foal by '+s.name+'.');for(const x of [m,s])if(x.owner==='ranch'&&Math.random()<.03){x.injury=S.tick+2;note(x.name+' was hurt during the breeding and needs two weeks of rest.')}return 'A foal is due in three seasons.'}
 function birth(m){let s=H(m.preg.sire);const allele=h=>h.genes[0]===distances[1]?pick([0,1]):distances.indexOf(h.genes[0])/2;let g=[distances[allele(m)+allele(s)]];
  g.push(...passTraits(m.genes.slice(1),s.genes.slice(1),4,.04*(S.pens||0)));for(const p of [m,s])if(p.owner==='ranch'&&p.genes.includes('Strong Genes')&&Math.random()<.35)notice(p,'Strong Genes','throws foals that look just like '+(p.sex==='Mare'?'her':'him'));
  const appearance=inheritAppearance(m,s);
@@ -842,15 +865,15 @@ function coatForecast(m,s){
 }
 function depart(h){let owned=h.owner==='ranch';h.owner=owned?'memorial':'lost';h.confirmed=owned;h.died=S.tick;delete h.preg;if(owned)note('In memory of '+h.name+'. '+cap(pr(h))+' traits are now recorded in the memorial pasture at the library.')}
 const HOME_COVER=120;
-function upkeep(){return herd().reduce((n,h)=>n+(age(h)>20?4:age(h)<2?5:7)+(h.feed?6+(active(h,'Hearty Eater')?2:0):0),0)}
+function upkeep(){return diffK('upkeep')*herd().reduce((n,h)=>n+(age(h)>20?4:age(h)<2?5:7)+(h.feed?6+(active(h,'Hearty Eater')?2:0):0),0)}
 function next(){if(S.retired||S.race)return;pay('Feed and care',-upkeep());{const wg=weeklyWages();if(wg)pay('Rider salaries and lodging',-wg)}for(const h of herd())if(age(h)>=2&&h.trained!==S.tick&&h.raced!==S.tick)h.cond=Math.max(0,h.cond-2);if(S.loan){pay('Loan repayments',-S.loan.pay);if(--S.loan.left<=0){delete S.loan;note('The bank loan is fully repaid.')}}if(S.cash<0){S.wasBroke=true;const od=Math.max(1,Math.ceil(-S.cash*.02));pay('Overdraft charges',-od);note('Overdraft charge: '+money(od)+' (2% of what the ranch owes).')}runAutos();resolveBets();S.tick++;
  for(let h of [...S.horses]){if(['archive','lost','memorial'].includes(h.owner))continue;
- if(age(h)>=h.life+(h.owner==='ranch'?S.vet:0)){depart(h);continue}
+ if(age(h)>=h.life+(h.owner==='ranch'?Math.floor(vetPow()):0)){depart(h);continue}
  if(h.owner==='ranch'){h.energy=Math.min(100,h.energy+(active(h,'Turbo Metabolism')?40:20)+(h.feed?5:0));if(active(h,'Turbo Metabolism')&&h.energy<100&&Math.random()<.12)notice(h,'Turbo Metabolism','bounced back from hard work unusually fast');if(h.preg?.due<=S.tick)birth(h);
  if(h.listed&&breedable(h)&&week()===1){pay('Stud fees',fee(h));S.studEarn=(S.studEarn||0)+fee(h);note(h.name+' earned '+money(fee(h))+' in outside stud fees.');if(Math.random()<.04){h.injury=S.tick+2;note(h.name+' was kicked while covering a mare and needs two weeks of rest.')}}}}
  if(S.tick>=(S.nextLots??0)){auction();S.nextLots=S.tick+rint(2,4)}
  if(week()===1){for(let i=0;i<4;i++)if(!S.horses.some(h=>h.farm===i&&h.owner==='rival'&&breedable(h)))outside(i)}
- jockeyWeek();rivalsWeek();
+ jockeyWeek();rivalsWeek();staffWeek();eventWeek();openSale();goalsWeek();yearAwards();
  if(S.tick>=800){S.retired=true;note('At age 77, your racing ledger is complete.')}save()}
 // tier 0 = local circuit, 1 = national stakes for 3-year-olds (a Triple Crown), 2 = international championships.
 const meets=[
@@ -863,7 +886,9 @@ const meets=[
  {name:'Royal Gold Cup',surface:'turf',size:5,venue:'Royal Heath',f:20,fee:500,purse:9000,len:2,tier:2,rep:6,ages:[4,9],prestige:3500,repGain:6,cup:3,when:()=>season()===1&&week()===3,sched:'summer, week 3',blurb:'A royal meeting’s marathon over two and a half miles. Only true stayers finish strongly.'},
  {name:'Prix de l’Étoile',surface:'turf',venue:'Parc de l’Étoile, France',f:12,fee:900,purse:20000,len:2,tier:2,rep:10,ages:[3,9],prestige:5000,repGain:8,cup:3,when:()=>season()===2&&week()===2,sched:'autumn, week 2',blurb:'Europe’s great autumn championship, open to 3-year-olds and older horses.'},
  {name:'Southern Cross Cup',surface:'turf',venue:'Southern Cross Park, Australia',f:16,fee:800,purse:16000,len:2,tier:2,rep:8,ages:[3,9],prestige:4500,repGain:8,cup:3,handicap:true,when:()=>season()===2&&week()===4,sched:'autumn, week 4',blurb:'A two-mile handicap. Better horses carry extra weight, which pulls the field together, so upsets are common.'},
- {name:'Desert Crown',surface:'dirt',venue:'Desert Crown Racecourse, UAE',f:10,fee:1200,purse:24000,len:1,tier:2,rep:12,ages:[4,9],prestige:6000,repGain:8,cup:3,when:()=>season()===3&&week()===4,sched:'winter, week 4',blurb:'The richest race in the world, run under lights in the desert.'}
+ {name:'Desert Crown',surface:'dirt',venue:'Desert Crown Racecourse, UAE',f:10,fee:1200,purse:24000,len:1,tier:2,rep:12,ages:[4,9],prestige:6000,repGain:8,cup:3,when:()=>season()===3&&week()===4,sched:'winter, week 4',blurb:'The richest race in the world, run under lights in the desert.'},
+ {name:'Maiden Sprint',surface:'dirt',venue:'Cloverfield Racecourse',f:7,fee:50,purse:400,len:0,tier:0,diff:0,rep:0,ages:[2,9],prestige:60,repGain:0,cup:0,maiden:true,when:()=>season()!==3&&week()%2===1,sched:'weeks 1 and 3, spring to autumn',blurb:'For horses that have never won a race.'},
+ {name:'Maiden Mile',surface:'turf',venue:'Cloverfield Racecourse',f:9,fee:60,purse:450,len:1,tier:0,diff:0,rep:0,ages:[2,9],prestige:70,repGain:0,cup:0,maiden:true,when:()=>season()!==3&&week()%2===0,sched:'weeks 2 and 4, spring to autumn',blurb:'For horses that have never won a race.'}
 ];
 const PAY=[1,.48,.27,.14,.08,.04,.02,.01],ORD=['1st','2nd','3rd','4th','5th','6th','7th','8th'];
 function openMeet(i){return meets[i].when()}
@@ -873,7 +898,7 @@ function meetIssue(h,i){
  if(S.ran?.tick===S.tick&&S.ran.races.includes(i)||S.entered?.tick===S.tick&&S.entered.races.includes(i))return 'This week’s '+m.name+' has already been run. It runs again '+m.sched+'.';
  if(S.bets?.some(b=>b.tick===S.tick&&b.i===i))return 'You have a bet on this race, so your horses can’t run in it.';
  if(S.rep<m.rep)return m.name+' needs a ranch reputation of '+m.rep+'. You have '+S.rep+'.';
- if(!h)return '';const a=age(h);
+ if(!h)return '';if(m.maiden&&h.wins>0)return 'Maiden races are only for horses that haven’t won a race yet.';const a=age(h);
  if(a<m.ages[0]||a>m.ages[1])return m.ages[0]===m.ages[1]?m.name+' is for '+m.ages[0]+'-year-olds only.':m.name+' needs a horse aged '+m.ages[0]+' or older.';
  return ''}
 function beginRace(h,j,i,plan){
@@ -888,7 +913,7 @@ function beginRace(h,j,i,plan){
  let runners=[{name:h.name,coat:h.coat,player:true,genes:h.genes,marking:h.marking,base:base+tactical,early:plan==='Lead early'?8:plan==='Close late'?-6:0,late:(active(h,traits[1])?6:0)+(j.style==='Patient closer'?2:0)+edge.late,fraction:0}];
  for(const e of todaysField(i))runners.push(rivalRunner(e,i));
  const factors=[['Race length',['Suited the horse','Not quite right','Wrong length'][Math.abs(L-g)]],['Riding plan',tactical?'Suited the horse':'Did not suit the horse'],['Starting energy',h.energy+'% · '+(h.energy>=70?'fresh':'tired')],['Jockey skill',(v=>v<3?'Average':v<5?'Good':'Excellent')((pace+drive+read)*.24*synergy)+' help from the saddle'],['Track conditions',weather()+' · '+((weather()==='Sloppy'&&(g===2||active(h,traits[4])))||(weather()==='Fast'&&g===0)?'favored this horse':'neutral')]];
- S.race={cost:m.fee,pct:t.pct,bonus:t.bonus,factors,runners,hid:h.id,jid:j.id,i,elapsed:0,speed:1,paused:false,plan,order:[],seed:Math.random()*4};
+ S.race={cost:m.fee,pct:t.pct,bonus:t.bonus,factors,runners,hid:h.id,jid:j.id,i,elapsed:0,speed:settings.speed||1,paused:false,plan,order:[],seed:Math.random()*4};
  S.result=null;save();return '';}
 function stepRace(dt){let r=S.race;if(!r||r.paused)return;dt*=r.speed;let m=meets[r.i];r.elapsed+=dt;
  r.runners.forEach((a,k)=>{if(a.finish)return;let f=a.fraction;let gait=a.base+a.early*(1-1.85*f)+(f>.7?a.late:0)+Math.sin(f*15+k+r.seed)*2;
@@ -897,7 +922,7 @@ function stepRace(dt){let r=S.race;if(!r||r.paused)return;dt*=r.speed;let m=meet
  {const me=r.runners[0];if(me.fraction>.05&&r.runners.some((a,k)=>k&&a.fraction>me.fraction))r.ledAll=false}
  if(r.runners.every(a=>a.finish))(r.watch?settleWatch:settle)(r)}
 function settle(r){let sorted=r.runners.slice().sort((a,b)=>a.finish-b.finish),pos=sorted.findIndex(a=>a.player)+1,h=H(r.hid),j=S.jockeys.find(j=>j.id===r.jid),m=meets[r.i];
- let gross=Math.round(m.purse*(PAY[pos-1]||0)),net=gross-Math.round(gross*(r.pct??10)/100)-(pos===1?(r.bonus||0):0);pay('Purses',net);S.gross+=gross;h.earn+=gross;h.starts++;h.wins+=+(pos===1);S.wins+=+(pos===1);fireSigns(h,j);
+ let gross=Math.round(m.purse*diffK('purse')*(PAY[pos-1]||0)),net=gross-Math.round(gross*(r.pct??10)/100)-(pos===1?(r.bonus||0):0);pay('Purses',net);S.gross+=gross;h.earn+=gross;h.starts++;h.wins+=+(pos===1);S.wins+=+(pos===1);if(pos<=3)S.top3=(S.top3||0)+1;if(pos===1&&(m.diff>=1||m.tier>=1))S.stakesWins=(S.stakesWins||0)+1;fireSigns(h,j);
  if(pos===1&&h.broken){h.alphaRun=(h.alphaRun||0)+1;if(h.alphaRun>=3){h.broken=false;h.alphaRun=0}}
  if(pos>1&&h.broken)h.alphaRun=0;
  if(pos===1){h.prestige+=m.prestige;const rep0=S.rep;S.rep+=m.repGain;repUnlocks(rep0);h.cups=(h.cups||0)+(m.cup||0);(h.mw=h.mw||{})[r.i]=(h.mw[r.i]||0)+1;h.yw=h.yw||{};(h.yw[year()]=h.yw[year()]||[]).push(r.i)}else{if(!active(h,traits[8]))h.slump=S.tick+2;if(h.genes.includes('Alpha')&&!h.broken){h.alphaRun=0;h.broken=true}}
@@ -905,8 +930,8 @@ function settle(r){let sorted=r.runners.slice().sort((a,b)=>a.finish-b.finish),p
  let clue=r.runners[0].early>0?'Broke sharply and took an early position.':'Settled behind the pace through the opening bend.';
  if(h.bonds[j.id]>=5)clue=active(h,traits[1])?'Your jockey felt another gear in the final furlong.':'Your jockey noticed the same rhythm as in morning workouts.';
  if(h.suspect&&active(h,h.suspect)){notice(h,h.suspect,'');clue=suspectClue(h)}raceSigns(h,m.len,r.plan,m);
- if(Math.random()<(.045+(age(h)>6?.035:0))*(h.genes.includes('Shelly Feet')?1.7:1)/(1+Math.max(-.4,(snd(h)-30)/40)+S.vet+S.barn*.2+skills(j)[2]/8+(active(h,traits[3])&&age(h)<7?2:0))){h.injury=S.tick+Math.max(2,4-S.vet);h.sound=Math.max(0,snd(h)-10);clue+=' A sore leg needs rest. Swimming can speed up the recovery.';if(h.genes.includes('Shelly Feet')&&Math.random()<.6)notice(h,'Shelly Feet','had thin, brittle hoof walls when the farrier checked the sore foot')}
- h.notes.unshift(clue);h.races=(h.races||[]).concat([{t:S.tick,i:r.i,pos,n:sorted.length,gross,jid:j.id,rating:Math.round(r.runners[0].base)}]).slice(-80);afterRace(sorted);raceAch(r,sorted,pos,h,j,m);S.result={cost:r.cost,teach:firstLesson('purse'),factors:r.factors,field:r.runners.map(a=>({name:a.name,coat:a.coat,marking:a.marking,fraction:1})),name:m.name,hid:h.id,pos,gross,net,clue,repGain:pos===1?m.repGain:0,sorted:sorted.map(a=>({name:a.name,ranch:a.ranch||'',time:a.finish,player:!!a.player}))};S.race=null;note(h.name+' finished '+ORD[pos-1]+' in '+m.name+' and brought home '+money(net)+'.');Music.sfx(pos===1?'win':pos<=3?'place':'lose');save()}
+ if(Math.random()<(.045+(age(h)>6?.035:0))*(h.genes.includes('Shelly Feet')?1.7-staffEff('farrier')*.05:1)/(1+Math.max(-.4,(snd(h)-30)/40)+vetPow()+S.barn*.2+skills(j)[2]/8+(active(h,traits[3])&&age(h)<7?2:0))){h.injury=S.tick+Math.max(2,4-Math.floor(vetPow()));h.sound=Math.max(0,snd(h)-(10-staffEff('farrier')*.5));clue+=' A sore leg needs rest. Swimming can speed up the recovery.';if(h.genes.includes('Shelly Feet')&&Math.random()<.6)notice(h,'Shelly Feet','had thin, brittle hoof walls when the farrier checked the sore foot')}
+ h.notes.unshift(clue);h.races=(h.races||[]).concat([{t:S.tick,i:r.i,pos,n:sorted.length,gross,jid:j.id,rating:Math.round(r.runners[0].base)}]).slice(-80);afterRace(sorted,r.i);raceAch(r,sorted,pos,h,j,m);const coLines=settleCo(r,sorted);S.result={co:coLines,cost:r.cost,teach:firstLesson('purse'),factors:r.factors,field:r.runners.map(a=>({name:a.name,coat:a.coat,marking:a.marking,fraction:1})),name:m.name,hid:h.id,pos,gross,net,clue,repGain:pos===1?m.repGain:0,sorted:sorted.map(a=>({name:a.name,ranch:a.ranch||'',time:a.finish,player:!!a.player||!!a.co}))};S.race=null;note(h.name+' finished '+ORD[pos-1]+' in '+m.name+' and brought home '+money(net)+'.');Music.sfx(pos===1?'win':pos<=3?'place':'lose');save()}
 </script><script>'use strict';
 const $=s=>document.querySelector(s), app=$('#app'), dialog=$('#dialog');
 let page=S.race?'Race day':'Overview',drawer=false,workRider=0,meet=0,rider=0,runner=0,plan='Even splits',mare=0,sire=0,clock=0,last=0,paint=0,toastTimer,dialogHorse=0;
@@ -922,7 +947,7 @@ function toast(s){let el=$('#toast');el.textContent=s;el.classList.add('toast');
 function modal(title,body){dialog.innerHTML='<button class="close" aria-label="Close dialog" onclick="closeModal()">×</button><h2>'+title+'</h2>'+tutDialogNote()+body;if(!dialog.open)dialog.showModal();tutGlow()}
 function closeModal(){dialog.close();dialogHorse=0}dialog.addEventListener('close',()=>{dialogHorse=0;render()});
 function go(p){if(S.race&&p!=='Race day')return toast('Finish watching the current race first.');closeModal();page=p;drawer=true;render();scrollTo(0,0)}
-function label(h){return h.listed?'At stud':h.chore===S.tick?'Hauling hay':h.preg?'In foal':h.injury>S.tick?'Recovering':age(h)>20?'Elder':h.rested||age(h)>9?'Breeding stock':age(h)<2?'Yearling':'Racehorse'}
+function label(h){return h.listed?'At stud':h.chore===S.tick?'Hauling hay':h.preg?'In foal · '+Math.max(1,h.preg.due-S.tick)+' wk':h.injury>S.tick?'Recovering':age(h)>20?'Elder':h.rested||age(h)>9?'Breeding stock':age(h)<2?'Yearling':'Racehorse'}
 function card(h){return '<button class="horsecard" onclick="profile('+h.id+')"><span class="portrait">'+Art.portrait(h)+badge(h.role||label(h),h.role==='Prize horse'?'gold':'green')+'</span><span class="horseinfo"><b class="horse-name">'+h.name+'</b>'+(h.unnamed?'<span class="suspect-line">Needs a name</span>':h.suspect&&h.owner==='ranch'&&!h.confirmed?'<span class="suspect-line">✦ Suspected '+h.suspect+'</span>':h.rumor&&!h.confirmed?'<span class="suspect-line">? Rumored '+h.rumor.trait+'</span>':'')+'<span class="sub">'+age(h)+' yr · '+h.sex+' · '+h.coat+'</span><span class="energyline">Energy <span class="bar"><i style="width:'+h.energy+'%"></i></span>'+Math.round(h.energy)+'%</span></span></button>'}
 function overview(){return '<div class="panel"><h2>Ranch journal</h2>'+coach()+small('Horses in residence: '+herd().length+' · Open stalls: '+(capacity()-herd().length-reserved()))+'<h3>Horses to visit</h3><div class="cards">'+herd().sort((a,b)=>Number(fit(b))-Number(fit(a))||Number(!!b.preg)-Number(!!a.preg)||a.trained-b.trained).slice(0,3).map(card).join('')+'</div></div>'}
 function forecast(o){let entries=Object.entries(o);return entries.length?'<div class="forecast">'+entries.map(([t,n])=>'<div class="row"><span>'+tt(t)+'</span><div class="bar"><i style="width:'+n+'%"></i></div><b>'+n+'%</b></div>').join('')+'</div>':small('No confirmed ancestral clues yet.')}
@@ -932,35 +957,35 @@ function toggleFeed(id){H(id).feed=!H(id).feed;save();render();profile(id)}
 function listStud(id){let h=H(id);h.listed=!h.listed;save();render();profile(id);toast(h.listed?'Standing at stud: available to rival farms each season. He can’t race while listed.':'Stud listing removed. He can race again.')}
 function confirmHorse(id,k){dialogHorse=0;let h=H(id);modal('Confirm '+({sell:'sale',geld:'gelding',retire:'retirement'}[k]),small({sell:'Sell '+h.name+' for '+money(value(h))+'? If '+(h.sex==='Mare'?'she':'he')+' dies away from Briarwood, '+pr(h)+' traits will never be fully recorded. Only what you have already confirmed stays on file.',geld:'Gelding improves racing consistency and permanently ends breeding eligibility.',retire:'Retirement permanently ends this horse’s racing career. It stays in your pasture.'}[k])+button('Confirm',"horseAction("+id+",'"+k+"')",'primary')+' '+button('Cancel','profile('+id+')'))}
 function horseAction(id,k){let h=H(id);if(k==='sell'){pay('Horse sales',value(h));h.owner='sold';h.listed=false;delete h.routine;h.autoHay=false}else if(k==='geld'){h.sex='Gelding';h.listed=false}else h.rested=true;note(h.name+({sell:' left for a new farm.',geld:' is now a gelding.',retire:' retired from racing.'}[k]));save();closeModal();render()}
-function startRace(){let msg=beginRace(H(runner),findJ(rider),meet,plan);if(msg)return toast(msg);Music.sfx('bell');drawer=false;render()}
+function startRace(){let msg=beginRace(H(runner),findJ(rider),meet,plan);if(msg)return toast(msg);addCoEntry();Music.sfx('bell');drawer=false;render()}
 function speedRace(){let r=S.race;r.speed=r.speed===1?2:r.speed===2?4:1;save();render()}function pauseRace(){S.race.paused=!S.race.paused;save();render()}function finishRace(){S.race.paused=false;while(S.race)stepRace(1/60);drawer=true;render()}
-function resultScreen(){let r=S.result;if(r.watch)return watchResult(r);return '<div class="panel"><div class="kicker">Official result</div><h2>'+H(r.hid).name+' finishes '+ord(r.pos)+'</h2><div class="stats">'+stat('Race',r.name)+stat(tip('Prize money','purse'),money(r.gross))+stat('After the jockey’s cut',money(r.net))+stat(tip('Reputation','reputation'),r.repGain?'+'+r.repGain+' → '+S.rep:'No change')+'</div>'+raceBooks(r)+'<table><tr><th>Place</th><th>Horse</th><th>Time behind</th></tr>'+r.sorted.map((a,i)=>'<tr><td>'+ord(i+1)+'</td><td>'+(a.player?'★ ':'')+a.name+(a.ranch?' <span class="sub">· '+a.ranch+'</span>':a.player?' <span class="sub">· Briarwood</span>':'')+'</td><td>'+(i?'+'+(a.time-r.sorted[0].time).toFixed(2)+'s':'Winner')+'</td></tr>').join('')+'</table>'+factorList(r.factors)+'<div class="notice">'+r.clue+'</div>'+button('Return to entries','clearResult()','primary')+'</div>'}
+function resultScreen(){let r=S.result;if(r.watch)return watchResult(r);return '<div class="panel"><div class="kicker">Official result</div><h2>'+H(r.hid).name+' finishes '+ord(r.pos)+'</h2><div class="stats">'+stat('Race',r.name)+stat(tip('Prize money','purse'),money(r.gross))+stat('After the jockey’s cut',money(r.net))+stat(tip('Reputation','reputation'),r.repGain?'+'+r.repGain+' → '+S.rep:'No change')+'</div>'+raceBooks(r)+'<table><tr><th>Place</th><th>Horse</th><th>Time behind</th></tr>'+r.sorted.map((a,i)=>'<tr><td>'+ord(i+1)+'</td><td>'+(a.player?'★ ':'')+a.name+(a.ranch?' <span class="sub">· '+a.ranch+'</span>':a.player?' <span class="sub">· Briarwood</span>':'')+'</td><td>'+(i?'+'+(a.time-r.sorted[0].time).toFixed(2)+'s':'Winner')+'</td></tr>').join('')+'</table>'+factorList(r.factors)+(r.co||[]).map(l=>'<div class="notice">'+l+'</div>').join('')+'<div class="notice">'+r.clue+'</div>'+button('Return to entries','clearResult()','primary')+'</div>'}
 function clearResult(){if(S.result?.watch)raceTab='bet';S.result=null;drawer=true;save();render()}
 function breeding(){let ms=herd().filter(h=>h.sex==='Mare'&&breedable(h)),ss=S.horses.filter(h=>['ranch','rival'].includes(h.owner)&&h.sex==='Stallion'&&breedable(h));if(!ms.some(h=>h.id===mare))mare=ms[0]?.id||0;if(!ss.some(h=>h.id===sire))sire=ss[0]?.id||0;let m=H(mare),s=H(sire),why=breedIssue(m,s),o={};for(let p of [m,s].filter(Boolean))for(let [t,n] of Object.entries(famOdds(p)))o[t]=Math.round((1-(1-(o[t]||0)/100)*(1-n/200))*1000)/10;
- return '<div class="twocol"><div class="panel"><div class="kicker">Breeding book</div><h2>Plan a pairing</h2>'+field('Broodmare','mare',ms.map(h=>[h.id,h.name]),mare)+field('Stallion','sire',ss.map(h=>[h.id,h.name+' · '+(h.owner==='rival'?farmName(h.farm):'Home stud')]),sire)+(s?small(s.wins+' wins in '+s.starts+' starts · '+(s.owner==='rival'?farmName(s.farm)+' · needs reputation '+2*s.farm+(S.rep<2*s.farm?' (you have '+S.rep+')':''):'Your own stallion'))+studSummary(s):'')+'<div class="notice">'+(why||'No shared ancestors in the last three generations, and a stall is free for the foal.')+'</div>'+action('Breed them · '+money(s?.owner==='rival'?fee(s):HOME_COVER),'cover()','primary',!!why)+'</div><div class="panel"><div class="kicker">Bloodline forecast</div><h2>What the foal might inherit</h2>'+small('These odds only count confirmed traits: race length from a DNA test, Big Heart from a heart scan, and everything recorded in the memorial pasture. Parents with unknown traits may pass on things nobody has spotted yet.'+(S.pens?' Your '+penNames[S.pens].toLowerCase()+' adds '+4*S.pens+'% to each trait’s chance.':''))+forecast(o)+lengthOdds(m,s)+'<h3>Foal coat odds</h3>'+small(coatForecast(m,s)||'Select both parents.')+small('Each parent carries two coat genes and passes one on, so a color neither parent shows can still turn up.')+(s?tree(s):'')+'</div></div>'}
+ return '<div class="twocol"><div class="panel"><div class="kicker">Breeding book</div><h2>Plan a pairing</h2>'+button('Open the breeding planner','planner()','small primary')+field('Broodmare','mare',ms.map(h=>[h.id,h.name]),mare)+field('Stallion','sire',ss.map(h=>[h.id,h.name+' · '+(h.owner==='rival'?farmName(h.farm):'Home stud')]),sire)+(s?small(s.wins+' wins in '+s.starts+' starts · '+(s.owner==='rival'?farmName(s.farm)+' · needs reputation '+2*s.farm+(S.rep<2*s.farm?' (you have '+S.rep+')':''):'Your own stallion'))+studSummary(s):'')+'<div class="notice">'+(why||'No shared ancestors in the last three generations, and a stall is free for the foal.')+'</div>'+action('Breed them · '+money(s?.owner==='rival'?fee(s):HOME_COVER),'cover()','primary',!!why)+inFoalList()+'</div><div class="panel"><div class="kicker">Bloodline forecast</div><h2>What the foal might inherit</h2>'+small('These odds only count confirmed traits: race length from a DNA test, Big Heart from a heart scan, and everything recorded in the memorial pasture. Parents with unknown traits may pass on things nobody has spotted yet.'+(S.pens?' Your '+penNames[S.pens].toLowerCase()+' adds '+4*S.pens+'% to each trait’s chance.':''))+forecast(o)+lengthOdds(m,s)+'<h3>Foal coat odds</h3>'+small(coatForecast(m,s)||'Select both parents.')+small('Each parent carries two coat genes and passes one on, so a color neither parent shows can still turn up.')+(s?'<h3>Sire’s pedigree</h3>'+pedigreeTree(s,sharedSet(m,s)):'')+'</div></div>'}
 function cover(){let msg=breed(H(mare),H(sire));save();render();toast(msg)}
-function market(){let hs=S.horses.filter(h=>h.owner==='auction');return '<div class="panel"><div class="kicker">Seasonal auction</div><h2>Sale ring</h2>'+small('New horses arrive every 2–4 weeks'+(S.nextLots>S.tick?', next in about '+(S.nextLots-S.tick)+' week'+(S.nextLots-S.tick===1?'':'s'):'')+'. Lots that don’t sell move on. Review the pedigree before bidding.')+'<div class="stack">'+hs.map(h=>'<div class="row record"><div><h3>'+h.name+'</h3>'+small(h.coat+' · '+age(h)+' yr · '+h.sex+' · '+h.wins+' wins')+'</div><div>'+button('Pedigree','profile('+h.id+')','small')+' '+action('Buy · '+money(price(h)),'buy('+h.id+')','small primary',herd().length+reserved()>=capacity()?'No unreserved stall.':S.cash<price(h)?'More funds needed.':'')+'</div></div>').join('')+'</div>'+small('Stalls including foal reservations: '+(herd().length+reserved())+' / '+capacity())+'</div>'}
-function price(h){return h.ask}function buy(id){let h=H(id);if(h?.owner!=='auction'||S.cash<price(h)||herd().length+reserved()>=capacity())return;pay('Horse purchases',-price(h));h.owner='ranch';note(h.name+' joined the stable.');save();render();toast('Purchase recorded.')}
+function market(){let hs=marketFilters(S.horses.filter(h=>h.owner==='auction'));return '<div class="panel"><div class="kicker">Seasonal auction</div><h2>Sale ring</h2>'+small('New horses arrive every 2–4 weeks'+(S.nextLots>S.tick?', next in about '+(S.nextLots-S.tick)+' week'+(S.nextLots-S.tick===1?'':'s'):'')+'. Lots that don’t sell move on. Review the pedigree before bidding.')+(saleLots().length?'<div class="notice"><b>The yearling sale is on this week.</b> '+button('Go to the sale','saleModal()','small primary')+'</div>':'')+marketBar()+'<div class="stack">'+hs.map(h=>'<div class="row record"><div><h3>'+h.name+'</h3>'+small(h.coat+' · '+age(h)+' yr · '+h.sex+' · '+h.wins+' wins'+(knownTraits(h).length?' · '+knownTraits(h).map(tt).join(', '):h.dna||h.heart||h.scope?' · tested, nothing notable':' · untested'))+'</div><div>'+button('Pedigree','profile('+h.id+')','small')+' '+action('Buy · '+money(price(h)),'buy('+h.id+')','small primary',herd().length+reserved()>=capacity()?'No unreserved stall.':S.cash<price(h)?'More funds needed.':'')+'</div></div>').join('')+'</div>'+small('Stalls including foal reservations: '+(herd().length+reserved())+' / '+capacity())+'</div>'}
+function price(h){return h.ask}function buy(id){let h=H(id);if(h?.owner!=='auction'||S.cash<price(h)||herd().length+reserved()>=capacity())return;pay('Horse purchases',-price(h));h.owner='ranch';S.buys=(S.buys||0)+1;note(h.name+' joined the stable.');save();render();toast('Purchase recorded.')}
 function office(){const cap=capacity(),nx=stallSteps[S.barn+1];return bankPanel()+'<div class="twocol"><div class="panel"><div class="kicker">Ranch improvements</div><h2>Facilities</h2>'+
  '<div class="sectionhead"><h3>Stable blocks</h3>'+badge(cap+' stalls')+'</div>'+small('A stable block is a row of stalls in your barn. Every horse needs its own stall, and a foal needs one from the moment it is on the way. You have built '+(S.barn+1)+' of 6 blocks, with room for '+cap+' horses. '+(S.barn<5?'The next block makes room for '+(nx-cap)+' more.':'Every block is built.')+' Each block also has a room for one jockey and one stable rider. More room also means fewer injuries.')+facilityButton('barn','Build stable block '+(S.barn+2)+' of 6')+
  '<div class="sectionhead"><h3>Breeding barn</h3>'+badge(penNames[S.pens])+'</div>'+small('The building where your staff breed your mares and look after them. Each upgrade makes a breeding attempt more likely to end in a pregnancy, and gives every known trait from the parents a slightly better chance (+4% per upgrade) of passing to the foal.')+facilityButton('pens','Upgrade breeding barn to level '+(S.pens+2)+' of 4')+
- '<div class="sectionhead"><h3>Vet clinic</h3>'+badge(['Basic','Clinic','Specialist'][S.vet])+'</div>'+small('Your on-site vets care for the whole herd. Each upgrade means breeding attempts succeed more often, injured horses heal faster, and horses live a little longer.')+facilityButton('vet','Upgrade vet clinic to level '+(S.vet+2)+' of 3')+'</div>'+
- '<div class="panel"><div class="kicker">Farm calendar</div><h2>'+date()+'</h2>'+small('Four weeks make a season. Skipping ahead grows foals and rests the herd, and the weekly bill is charged for every week skipped.')+'<div class="actions">'+action('Next season','skipAsk(4)','small')+action('Next year','skipAsk(16)','small')+'</div><div class="sectionhead"><h3>Local farm work</h3></div>'+hayPanel()+'</div></div>'+booksPanel()}
+ '<div class="sectionhead"><h3>Vet clinic</h3>'+badge(['Basic','Clinic','Specialist'][S.vet])+'</div>'+small('The clinic is your vet’s and farrier’s equipment. Each upgrade raises how much of their skill they can put to work: up to '+Math.floor(staffCap('vet'))+' now. Hire them below.')+facilityButton('vet','Upgrade vet clinic to level '+(S.vet+2)+' of 3')+'</div>'+
+ '<div class="panel"><div class="kicker">Farm calendar</div><h2>'+date()+'</h2>'+small('Four weeks make a season. Skipping ahead grows foals and rests the herd, and the weekly bill is charged for every week skipped.')+'<div class="actions">'+action('Next season','skipAsk(4)','small')+action('Next year','skipAsk(16)','small')+'</div><div class="sectionhead"><h3>Local farm work</h3></div>'+hayPanel()+'</div></div>'+staffPanel()+booksPanel()}
 function dayWork(id){
  const h=H(id??hayHorse);if(!h||!canHaul(h))return;const amt=haul(h);save();render();toast(h.name+' delivered the hay. '+money(amt)+' paid.')}
-function haul(h){const amt=S.cash<0?50:30;S.work=S.tick;S.workHorse=h.id;h.chore=S.tick;if(age(h)<=9&&!h.rested)h.energy=Math.max(0,h.energy-10);h.notes.unshift('Hauled hay for a neighbor this week.');pay('Farm work',amt);return amt}
+function haul(h){const amt=S.cash<0?50:30;S.work=S.tick;S.workHorse=h.id;h.chore=S.tick;if(age(h)<=9&&!h.rested)h.energy=Math.max(0,h.energy-10);h.notes.unshift('Hauled hay for a neighbor this week.');S.hauls=(S.hauls||0)+1;pay('Farm work',amt);return amt}
 function haulAll(){const hs=herd().filter(h=>canHaul(h)&&!racer(h));if(!hs.length)return;let t=0;for(const h of hs)t+=haul(h);save();render();toast(hs.length+' horses hauled hay. '+money(t)+' paid.')}
 function skipAsk(n){let count=n-S.tick%n;modal('Advance '+count+' weeks?',small('The herd will age and weekly upkeep will be charged. Births and memorials will appear in the ledger.')+button('Advance calendar','advance('+count+')','primary')+' '+button('Cancel','closeModal()'))}
 function advance(n=1){
  if(S.race||S.retired)return;closeModal();Music.sfx('week');const before=S.cash,start=S.tick,events=[];let costs=0,loans=0,wages=0;
- for(let i=0;i<n&&!S.retired;i++){const prev=S.log[0];costs+=upkeep();loans+=S.loan?.pay||0;wages+=weeklyWages();next();const end=S.log.indexOf(prev);events.push(...S.log.slice(0,end<0?S.log.length:end).reverse())}
+ for(let i=0;i<n&&!S.retired;i++){const prev=S.log[0];costs+=upkeep();loans+=S.loan?.pay||0;wages+=weeklyWages();next();const end=S.log.indexOf(prev);events.push(...S.log.slice(0,end<0?S.log.length:end).reverse());if(i<n-1&&stopAdvance())break}
  if(S.retired){page='Legacy ledger';drawer=true}render();
  const graves=S.horses.filter(h=>h.owner==='memorial'&&h.died>start);
  const u=upkeep(),runway=u?S.cash/u:Infinity;
- if(!events.length&&!graves.length&&S.cash>=0&&runway>=10&&S.lessons?.upkeep){toast(date()+' · Feed and care −'+money(costs));return}
- recap={title:S.tick-start===1?'Week recap':(S.tick-start)+' weeks later',body:'<div class="kicker">'+date()+'</div>'+small('The herd rested. Feed and care cost '+money(costs)+'.'+(wages?' Rider salaries and lodging came to '+money(wages)+'.':'')+(loans?' Loan repayments came to '+money(loans)+'.':''))+lesson('upkeep','Every horse eats and needs care each week: about '+money(7)+' for an adult, '+money(5)+' for a foal, '+money(4)+' for an elder, and '+money(6)+' more on grain. Rider salaries are added on top. This week’s bill is always printed on the calendar button, so it never sneaks up on you.')+(runway<10&&S.cash>=0?lesson('runway','Savings now cover fewer than ten weeks of care. Purses and stud fees are steady income, and selling a horse you no longer need lowers the weekly bill.'):'')+stat('Change in ranch funds',(S.cash>=before?'+':'−')+money(Math.abs(S.cash-before)))+(S.cash<0?small('The ranch is overdrawn, and the bank charges 2% of the shortfall each week. A loan at the office, selling a horse, or hay deliveries will help.'): '')+events.map(e=>'<div class="record"><b>'+e.date+'</b>'+small(e.s)+'</div>').join('')+graves.map(h=>small(h.name+' · traits now known: ')+h.genes.map(chip).join('')).join('')+button('Continue','closeModal()','primary')};showRecap()
+ if(!events.length&&!graves.length&&S.cash>=0&&runway>=10&&S.lessons?.upkeep){toast(date()+' · Feed and care −'+money(costs));afterWeek();return}
+ recap={title:S.tick-start===1?'Week recap':(S.tick-start)+' weeks later',body:'<div class="kicker">'+date()+'</div>'+small('The herd rested. Feed and care cost '+money(costs)+'.'+(wages?' Rider salaries and lodging came to '+money(wages)+'.':'')+(loans?' Loan repayments came to '+money(loans)+'.':''))+lesson('upkeep','Every horse eats and needs care each week: about '+money(7)+' for an adult, '+money(5)+' for a foal, '+money(4)+' for an elder, and '+money(6)+' more on grain. Rider salaries are added on top. This week’s bill is always printed on the calendar button, so it never sneaks up on you.')+(runway<10&&S.cash>=0?lesson('runway','Savings now cover fewer than ten weeks of care. Purses and stud fees are steady income, and selling a horse you no longer need lowers the weekly bill.'):'')+stat('Change in ranch funds',(S.cash>=before?'+':'−')+money(Math.abs(S.cash-before)))+(S.cash<0?small('The ranch is overdrawn, and the bank charges 2% of the shortfall each week. A loan at the office, selling a horse, or hay deliveries will help.'): '')+events.map(e=>'<div class="record"><b>'+e.date+'</b>'+small(e.s)+'</div>').join('')+graves.map(h=>small(h.name+' · traits now known: ')+h.genes.map(chip).join('')).join('')+button('Continue','closeModal();afterWeek()','primary')};showRecap()
 }
-function ledger(){let dead=S.horses.filter(h=>h.owner==='memorial'),champ=S.horses.filter(h=>h.earn).sort((a,b)=>b.earn-a.earn).slice(0,5);return (S.retired?'<div class="retirement"><div class="kicker">Briarwood Ranch · Fifty years</div><h1>Retirement plaque</h1><p>Your racing dynasty, at age 77.</p></div>':'')+'<div class="stats">'+stat('Gross purses',money(S.gross))+stat('Wins / homebreds',S.wins+' / '+S.foals)+stat('Traits discovered',new Set(dead.flatMap(h=>h.genes)).size)+'</div><div class="twocol"><div class="panel"><h2>Hall of fame</h2>'+(champ.map(h=>small(h.name+' · '+h.wins+' wins · '+money(h.earn))).join('')||small('Enter a race to start the ranch record.'))+'<div class="sectionhead"><h2>Memorial pasture</h2></div>'+(dead.map(h=>'<div class="memorial panel"><h3>'+h.name+'</h3>'+small('Lived '+Math.floor((h.died-h.born)/16)+' years')+h.genes.map(chip).join('')+'</div>').join('')||small('Horses kept here until their passing leave their true trait cards in this pasture.'))+'</div>'+trophyRoom()+traitBook()+rivalsPanel()+'<div class="panel"><h2>Ranch chronicle</h2>'+S.log.slice(0,24).map(e=>'<div class="record"><b>'+e.date+'</b>'+small(e.s)+'</div>').join('')+'</div></div>'}
+function ledger(){let dead=S.horses.filter(h=>h.owner==='memorial'),champ=S.horses.filter(h=>h.earn).sort((a,b)=>b.earn-a.earn).slice(0,5);return (S.retired?'<div class="retirement"><div class="kicker">Briarwood Ranch · Fifty years</div><h1>Retirement plaque</h1><p>Your racing dynasty, at age 77.</p></div>':'')+'<div class="stats">'+stat('Gross purses',money(S.gross))+stat('Wins / homebreds',S.wins+' / '+S.foals)+stat('Traits discovered',new Set(dead.flatMap(h=>h.genes)).size)+'</div><div class="twocol"><div class="panel"><h2>Hall of fame</h2>'+(champ.map(h=>small(h.name+' · '+h.wins+' wins · '+money(h.earn))).join('')||small('Enter a race to start the ranch record.'))+'<div class="sectionhead"><h2>Memorial pasture</h2></div>'+(dead.map(h=>'<div class="memorial panel"><h3>'+h.name+'</h3>'+small('Lived '+Math.floor((h.died-h.born)/16)+' years')+h.genes.map(chip).join('')+'</div>').join('')||small('Horses kept here until their passing leave their true trait cards in this pasture.'))+'</div>'+awardsPanel()+trophyRoom()+traitBook()+rivalsPanel()+'<div class="panel"><h2>Ranch chronicle</h2>'+S.log.slice(0,24).map(e=>'<div class="record"><b>'+e.date+'</b>'+small(e.s)+'</div>').join('')+'</div></div>'}
 function guide(){modal('Field guide',
  '<h3>The goal</h3>'+small('You inherited Briarwood at 27 and run it until you are 77. A year has four seasons of four weeks. Build a racing family whose traits you understand, and leave a record worth reading.')+
  '<h3>Getting around</h3>'+small('Pick a place on the estate map. Its desk opens on the right; press E or Escape to put it away.')+
@@ -971,7 +996,7 @@ function guide(){modal('Field guide',
  '<h3>Money</h3>'+small('Feed and care are charged every week. Prize money and stud fees are your main income. If cash falls below $0, the bank charges 2% of the shortfall each week. A bank loan, selling a horse, or hay deliveries can get you back on your feet. Every free horse can haul hay once a week, which makes retired horses earn their keep.')+
  '<h3>Music</h3>'+small('Music starts with your first click. Use the speaker at the top of the screen, or press M, to mute it. The slider sets the volume. Each place on the ranch has its own tune.')+'<h3>Reputation</h3>'+small('Wins build reputation. It unlocks the Heritage Cup and the best rival stallions.')+
  button('Back to the ranch','closeModal()','primary')+' '+button('Restart steward’s notes','tutReplay()','small')+' '+button('Main menu','toMenu()','small'))}
-function render(){if(view==='game')sweepAch();renderWorld();Music.theme(themeFor())}
+function render(){if(view==='game'){sweepAch();checkGoals()}renderWorld();setTimeout(tipsCheck,600);Music.theme(themeFor())}
 function draw(){drawWorld()}
 function tick(ms){clock+=ms/1000;let racing=!!S.race;if(racing){for(let t=0;t<ms&&S.race;t+=1000/60)stepRace(Math.min(1000/60,ms-t)/1000);if(!S.race){drawer=true;render()}}draw()}
 function frame(now){let dt=last?Math.min(now-last,150):0;last=now;paint+=dt;if(paint>60){tick(paint);paint=0}requestAnimationFrame(frame)}
@@ -1015,10 +1040,10 @@ function coach(){const st=tour[S.tut];if(st&&S.tut>0)return '<div class="kicker"
 function visitDesk(p){go(p);drawer=true;render()}
 function toggleDesk(){drawer=!drawer;render();if(drawer)document.querySelector('.desk-close')?.focus()}
 function orient(){S.worldIntro=true;save();render()}
-function weekBill(){const bill=upkeep()+(S.loan?.pay||0)+weeklyWages(),weeks=bill?Math.floor(S.cash/bill):Infinity;return (S.cash<0?'<span class="runway">Overdrawn · 2% a week</span>':weeks<6?'<span class="runway">'+Math.max(0,weeks)+' weeks funded</span>':'')+action('Next week · −'+money(bill),'advance()','week',!!S.race)}
+function weekBill(){const bill=upkeep()+(S.loan?.pay||0)+weeklyWages(),weeks=bill?Math.floor(S.cash/bill):Infinity;return (S.cash<0?'<span class="runway">Overdrawn · 2% a week</span>':weeks<6?'<span class="runway">'+Math.max(0,weeks)+' weeks funded</span>':'')+action('Next week · −'+money(bill),'advance()','week',!!S.race)+button('»','advanceTo()','week week-more')}
 function locationContent(){
  if(page==='Overview')return overview();
- if(page==='My stable')return small('Choose a horse to see its care, workouts and family records.')+'<div class="cards">'+herd().map(card).join('')+'</div>'+routinesPanel();
+ if(page==='My stable')return small('Choose a horse to see its care, workouts and family records.')+stableView_()+(stableView==='table'?herdTable():'<div class="cards">'+herd().map(card).join('')+'</div>')+routinesPanel();
  if(page==='Race day')return racePage();
  if(page==='Breeding')return breeding();
  if(page==='Market')return market();
@@ -1237,7 +1262,7 @@ function profile(id){
   meter(tip('Ground manners','manners'),h.mental,10,(age(h)<=2?'How calm and easy to handle this horse is. Early handling and gate schooling build it.':'How calm and easy to handle this horse is. Gate schooling still builds it, at half speed after age 2.')+' Above 10, it helps the horse break cleanly from the gate: up to +2 race rating at 20.'+' Three calm-mind traits (Quick Learner, Unshakeable and Jockey’s Favorite) stay switched off until it reaches 10.')+
   small(h.read==null?'<b>Best race length:</b> not known yet. After one breeze workout, your trainer will know whether this horse is best at short, middle-length or long races, and the answer will appear here.':'<b>Best race length:</b> '+['short races (sprints)','middle-length races','long races'][h.read]+'. Your trainer worked this out from a breeze workout.')+small('Each horse can do one workout per week.')+
   workoutPicker()+trainButtons(h)+'<div class="actions">'+action(h.feed?'Switch back to hay':'Feed grain · +'+money(6)+'/wk','toggleFeed('+id+')','small')+'</div>'+small('Grain makes workouts count for more.')+routineBox(h):'')+
- raceLog(h)+'<div class="actions" style="margin-top:16px">'+button('Compare with other horses','addCompare('+id+')','small')+'</div><h3 style="margin-top:22px">Family tree</h3>'+tree(h)+'<div class="kicker">Traits that may run in this family</div>'+forecast(odds(h))+(h.notes.length?'<div class="notice">'+h.notes[0]+'</div>':'')+
+ raceLog(h)+'<div class="actions" style="margin-top:16px">'+button('Compare with other horses','addCompare('+id+')','small')+tagSelect(h)+'</div><h3 style="margin-top:22px">Pedigree</h3>'+pedigreeTree(h)+((h.awards||[]).length?'<div class="notice">🏆 '+h.awards.join(' · ')+'</div>':'')+'<div class="kicker">Traits that may run in this family</div>'+forecast(odds(h))+(h.notes.length?'<div class="notice">'+h.notes[0]+'</div>':'')+
  (owned?'<div class="record">Market value '+money(value(h))+' · based on age, wins, the family’s race record (geldings count extra) and how much of the family’s traits are known.'+(progeny(h)||siblings(h)?'<br>Family record: '+[progeny(h)?'foals '+Math.round(progeny(h)):'',siblings(h)?'brothers and sisters '+Math.round(siblings(h)):''].filter(Boolean).join(' · ')+' prestige.':'')+'</div><div class="actions">'+action('Sell · '+money(value(h)),"confirmHorse("+id+",'sell')",'small',h.preg?'Cannot sell while in foal.':'')+(h.sex==='Stallion'?action(h.listed?'Stop offering at stud':'Offer at stud · '+money(fee(h))+' a season','listStud('+id+')','small',!breedable(h)&&!h.listed?'Stallions must be healthy and aged 3–20.':'')+action('Geld stallion',"confirmHorse("+id+",'geld')",'small'):'')+(!h.rested&&age(h)>=2&&age(h)<=9?action('Retire from racing',"confirmHorse("+id+",'retire')",'small'):'')+'</div>':''));
 }
 
@@ -1407,7 +1432,7 @@ function entryPage(){
   field('Horse','horse',hs.map(h=>[h.id,h.name+' · '+h.energy+'% energy']),runner)+distanceRead(h,meet)+
   field('Jockey','rider',rs.map(j=>[j.id,j.name+(j.contract?' · your jockey · '+j.contract.pct+'% cut':' · free agent · '+jFee(j)+'% cut')]),rider)+
   field('Riding plan','plan',[['Lead early',0],['Even splits',1],['Close late',2]].map(([v,i])=>[v,planLabel[i]+(h?.read===i?' · recommended':'')]),plan)+
-  '<div class="notice">'+(why||'The jockey rides the whole race using your plan. You watch from the rail.')+'</div>'+(why?'':breakEven(m,cost,t))+action('Enter and watch · '+money(cost),'startRace()','primary',!!why)+'</div>'+
+  '<div class="notice">'+(why||'The jockey rides the whole race using your plan. You watch from the rail.')+'</div>'+(why?'':breakEven(m,cost,t))+action('Enter and watch · '+money(cost),'startRace()','primary',!!why)+(why?'':coPanel(h,j))+'</div>'+
   '<div class="stack"><div class="panel"><div class="kicker">About this race</div><h2>'+m.name+'</h2><div class="stats">'+stat('Length',m.f+' '+tip('furlongs','furlong'))+stat(tip('Prize for 1st','purse'),money(m.purse))+stat(tip('Track','track'),weather())+'</div>'+raceSuits(meet)+
   raceAbout(meet)+'</div>'+fieldPanel(meet,h,j)+
   (j?'<div class="panel"><div class="kicker">Jockey for this race</div><h2>'+j.name+'</h2>'+small(tip(j.style,j.style)+' · age '+jAge(j)+' · '+j.wins+' win'+(j.wins===1?'':'s')+' from '+j.rides+' rides')+jStats(j)+
@@ -1448,25 +1473,25 @@ let view='title',loadMode='load';
 function resetUI(){page=S.race?'Race day':'Overview';drawer=false;dialogHorse=0;workRider=0;rider=0;runner=0;meet=0;mare=0;sire=0;tutPeek=null;tutMin=null;recap=null;deal=null;jTab='race'}
 function slotSummary(d){
  const p=d.horses.find(h=>h.role==='Prize horse'),n=d.horses.filter(h=>h.owner==='ranch').length,y=Math.floor(d.tick/16)+1;
- return {title:'Briarwood'+(p?' · '+p.name:''),line:(d.retired?'Retired after 50 years':'Year '+y+' · '+seasons[Math.floor(d.tick/4)%4]+', week '+(d.tick%4+1))+' · '+money(d.cash)+' · '+n+' horse'+(n===1?'':'s')+' · '+(d.wins||0)+' win'+(d.wins===1?'':'s'),
+ return {title:'Briarwood'+(p?' · '+p.name:''),line:(d.diff&&d.diff!=='standard'?DIFF[d.diff].name+' · ':'')+(d.retired?'Retired after 50 years':'Year '+y+' · '+seasons[Math.floor(d.tick/4)%4]+', week '+(d.tick%4+1))+' · '+money(d.cash)+' · '+n+' horse'+(n===1?'':'s')+' · '+(d.wins||0)+' win'+(d.wins===1?'':'s'),
   when:d.saved?'Last played '+new Date(d.saved).toLocaleString([],{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):''}}
 function slotCard(d,i){
- if(!d)return '<div class="slot empty"><div class="slot-n">'+(i+1)+'</div><div class="slot-info"><b>Empty slot</b><span>Room for a new ranch.</span></div><div class="slot-act">'+(loadMode==='replace'?'':button('Start a new ranch here','newRanch('+i+')','small'))+'</div></div>';
+ if(!d)return '<div class="slot empty"><div class="slot-n">'+(i+1)+'</div><div class="slot-info"><b>Empty slot</b><span>Room for a new ranch.</span></div><div class="slot-act">'+(loadMode==='replace'?'':button('Start a new ranch here','newRanchAsk('+i+')','small'))+'</div></div>';
  const m=slotSummary(d);
  return '<div class="slot"><div class="slot-n">'+(i+1)+'</div><div class="slot-info"><b>'+m.title+'</b><span>'+m.line+'</span><small>'+m.when+'</small></div><div class="slot-act">'+
-  (loadMode==='replace'?button('Clear and start new','askReplace('+i+')','primary small'):button('Load','loadSlot('+i+')','primary small')+button('Delete','askDelete('+i+')','small danger'))+'</div></div>'}
+  (loadMode==='replace'?button('Clear and start new','askReplace('+i+')','primary small'):button('Load','loadSlot('+i+')','primary small')+button('Export','exportSlot('+i+')','small')+button('Delete','askDelete('+i+')','small danger'))+'</div></div>'}
 function renderTitle(){
  const slots=[0,1,2].map(readSlot),count=slots.filter(Boolean).length;
  let latest=null;slots.forEach((d,i)=>{if(d&&(latest==null||(d.saved||0)>(slots[latest].saved||0)))latest=i});
  const inner=view==='title'
   ?'<div class="title-card"><div class="logo"><span class="crest big">♞</span><h1>Bridle &amp; Bloom</h1><div class="tag">A racing legacy</div></div><div class="menu">'+
     (latest!=null?button('Continue · '+slotSummary(slots[latest]).title,'loadSlot('+latest+')','primary'):'')+
-    button('Start a new ranch','newRanch()',latest==null?'primary':'')+
+    button('Start a new ranch','newRanchAsk()',latest==null?'primary':'')+
     button(count?'Load ranch · '+count+' of 3':'Load ranch · no saved ranches yet',"showLoad('load')",'',!count)+
-    '</div><div class="title-foot">Progress saves automatically in this browser. You can keep up to 3 ranches.</div></div>'
+    button('Settings','settingsModal()','small')+'</div><div class="title-foot">Progress saves automatically in this browser. You can keep up to 3 ranches, and export them as files from Load ranch.</div></div>'
   :'<div class="load-panel"><div class="kicker">'+(loadMode==='replace'?'All three slots are full':'Load ranch')+'</div><h2>'+(loadMode==='replace'?'Choose a ranch to clear':'Your ranches')+'</h2>'+
     (loadMode==='replace'?small('You can keep up to 3 ranches. To start a new journey, pick one to clear. Clearing a ranch can’t be undone.'):small('Pick a ranch to keep playing, or delete one you’re finished with.'))+
-    slots.map(slotCard).join('')+'<div class="actions">'+button('← Back','showTitle()','small')+'</div></div>';
+    slots.map(slotCard).join('')+'<div class="actions">'+button('← Back','showTitle()','small')+button('Import a ranch file','importPick()','small')+'</div></div>';
  app.innerHTML='<canvas id="world" aria-label="Horses grazing on Briarwood Ranch"></canvas><div class="world-shade"></div><div class="title-veil'+(view==='load'?' dim':'')+'"></div><section class="title-screen">'+inner+'</section>';drawWorld()}
 function showTitle(){closeModal();view='title';render()}
 function showLoad(mode){closeModal();loadMode=mode;view='load';render()}
@@ -1475,10 +1500,10 @@ function curtain(fn,line,sub){
  const c=document.createElement('div');c.className='curtain';c.innerHTML='<div><span class="crest">♞</span>'+line+(sub?'<small>'+sub+'</small>':'')+'</div>';
  document.body.appendChild(c);requestAnimationFrame(()=>requestAnimationFrame(()=>c.classList.add('in')));
  setTimeout(()=>{fn();c.classList.add('out')},750);setTimeout(()=>c.remove(),1900)}
-function newRanch(i){
+function newRanch(i,diff){
  if(i==null)i=[0,1,2].find(k=>!readSlot(k));
  if(i==null)return showLoad('replace');
- closeModal();curtain(()=>{fresh();S.slot=i;migrateLate();save();resetUI();view='game';render()},'Welcome to Briarwood','SPRING · YEAR 1')}
+ closeModal();curtain(()=>{fresh();S.slot=i;S.diff=DIFF[diff]?diff:'standard';S.cash=DIFF[S.diff].cash;migrateLate();save();resetUI();view='game';render()},'Welcome to Briarwood','SPRING · YEAR 1')}
 function loadSlot(i){
  const d=readSlot(i);if(!d)return render();
  closeModal();curtain(()=>{S=d;S.slot=i;migrate();migrateLate();resetUI();view='game';render()},'Welcome back','YEAR '+(Math.floor(d.tick/16)+1)+' · '+seasons[Math.floor(d.tick/4)%4].toUpperCase())}
@@ -1504,7 +1529,7 @@ function raceSigns(h,i,plan,m){m=m||meets[0];const hot=m.name==='Desert Crown'||
  for(const t of h.genes.slice(1)){if(t===h.suspect||!active(h,t))continue;
   const p={'Second Wind':.35,'Big Heart':.25,'Clockwork Stride':plan==='Lead early'&&i>0?.35:0,'Clean Gait':weather()==='Sloppy'?.4:0,'Jockey’s Favorite':.2,'Unshakeable':.15,'Spring-Loaded Tendons':age(h)<7?.12:0,
    'Alpha':h.broken?0:.3,'Bleeder':i>0?.3:0,'Roarer':i>0?.35:0,'Turf Lover':m.surface==='turf'?.3:0,'Dirt Lover':m.surface==='dirt'?.3:0,'Good Traveler':m.tier===2?.45:0,'Heat Tolerant':hot?.3:0}[t]||0;
-  if(Math.random()<p)notice(h,t,RACE_SIGNS[t])}}
+  if(Math.random()<p*(1+staffEff('trainer')*.04))notice(h,t,RACE_SIGNS[t])}}
 /* ---------- Hay deliveries ---------- */
 let hayHorse=0;
 fieldHints.hay='Hauling hay costs a horse its race this week. Retired horses and older broodmares are ideal.';
@@ -1576,7 +1601,7 @@ function placeBet(){
 function resolveBets(){
  const due=(S.bets||[]).filter(b=>b.tick===S.tick);if(!due.length)return;S.betLog=S.betLog||[];
  for(const i of new Set(due.map(b=>b.i))){
-  const f=todaysField(i),rs=f.map((e,x)=>({...rivalRunner(e,i),x})).sort((a,b)=>b.base-a.base);afterRace(rs);
+  const f=todaysField(i),rs=f.map((e,x)=>({...rivalRunner(e,i),x})).sort((a,b)=>b.base-a.base);afterRace(rs,i);
   for(const b of due.filter(b=>b.i===i)){const p=rs.findIndex(o=>o.x===b.k),hit=p<={win:0,place:1,show:2}[b.type],won=Math.round(b.stake*b.mult);
    if(hit){pay('Betting',won);if(b.mult>=11)award('sharp')}
    const line=meets[i].name+': '+b.name+' finished '+ORD[p]+'. Your '+b.type+' bet '+(hit?'paid '+money(won)+'.':'lost '+money(b.stake)+'.');S.betLog.unshift(line);note(line)}
@@ -1681,11 +1706,11 @@ function watchRace(i){
  if(S.race||ranNow(i))return;const mineB=(S.bets||[]).filter(b=>b.tick===S.tick&&b.i===i);if(!mineB.length)return;
  const f=todaysField(i),pickK=mineB[0].k,order=[pickK,...f.map((_,x)=>x).filter(x=>x!==pickK)];
  const runners=order.map(x=>({...rivalRunner(f[x],i),x,fav:mineB.some(b=>b.k===x)}));
- S.race={watch:true,i,runners,elapsed:0,speed:1,paused:false,seed:Math.random()*4,order:[]};S.result=null;Music.sfx('bell');drawer=false;save();render()}
+ S.race={watch:true,i,runners,elapsed:0,speed:settings.speed||1,paused:false,seed:Math.random()*4,order:[]};S.result=null;Music.sfx('bell');drawer=false;save();render()}
 function watchCall(r){const lead=r.runners.reduce((a,b)=>b.fraction>a.fraction?b:a),me=r.runners[0],pos=1+r.runners.filter(a=>a!==me&&a.fraction>me.fraction).length;
  return (lead===me?me.name+' leads':lead.name+' leads · '+me.name+' '+ORD[pos-1])+' · '+Math.round(lead.fraction*100)+'%'}
 function settleWatch(r){
- const sorted=r.runners.slice().sort((a,b)=>a.finish-b.finish),m=meets[r.i];afterRace(sorted);
+ const sorted=r.runners.slice().sort((a,b)=>a.finish-b.finish),m=meets[r.i];afterRace(sorted,r.i);
  if(S.ran?.tick!==S.tick)S.ran={tick:S.tick,races:[]};S.ran.races.push(r.i);
  S.betLog=S.betLog||[];const lines=[];let back=0,staked=0;
  for(const b of (S.bets||[]).filter(b=>b.tick===S.tick&&b.i===r.i)){const p=sorted.findIndex(o=>o.x===b.k),hit=p<={win:0,place:1,show:2}[b.type],won=Math.round(b.stake*b.mult);staked+=b.stake;
@@ -1724,7 +1749,7 @@ function train(h,type,j){
  const why=trainWhy(h,type);if(why)return why==='Already worked this week.'?'Rest until next week.':why;
  if(j&&type!=='turnout'&&loadLeft(j)<=0)return j.name+' has already led '+RIDER_LOAD+' workouts this week. Pick another stable rider or the stable hands.';
  const T=TRAININGS[type],young=age(h)<=3?1.5:1;
- let gain=(active(h,'Quick Learner')?1.3:1)*(h.feed?(active(h,'Hearty Eater')?1.75:1.5):1)*6*(j?1+(j.skill-4)*.06:.8)*(j&&j.spec===T.spec?1.3:1);
+ let gain=(1+staffEff('trainer')*.03)*(active(h,'Quick Learner')?1.3:1)*(h.feed?(active(h,'Hearty Eater')?1.75:1.5):1)*6*(j?1+(j.skill-4)*.06:.8)*(j&&j.spec===T.spec?1.3:1);
  h.trained=S.tick;h.sound=snd(h);let hint='';
  if(type==='turnout'){h.energy=Math.min(100,h.energy+15);const slump=h.slump>S.tick;h.slump=0;hint=slump?'A week of grass and sky. The sting of the last defeat is gone.':'A quiet week in the paddock. Fresh and bright-eyed.'}
  else{
@@ -1822,12 +1847,12 @@ function raceLog(h){
   '<defs><linearGradient id="rlfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d7a52" stop-opacity=".35"/><stop offset="1" stop-color="#4d7a52" stop-opacity=".04"/></linearGradient></defs>'+
   ticks.map(v=>'<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" class="rl-grid"/><text x="'+(pl-6)+'" y="'+(Y(v)+4)+'" class="rl-axis" text-anchor="end">'+v+'</text>').join('')+
   (area?'<path d="'+area+'" fill="url(#rlfill)"/>':'')+(rs.length>1?'<path d="'+line+'" class="rl-line"/>':'')+
-  rs.map((x,k)=>'<circle cx="'+pts[k][0].toFixed(1)+'" cy="'+pts[k][1].toFixed(1)+'" r="'+(x.pos===1?6:4.5)+'" fill="'+dot(x)+'" class="rl-dot" tabindex="0" data-tip="'+tipFor(x)+'"/>').join('')+
+  rs.map((x,k)=>'<circle cx="'+pts[k][0].toFixed(1)+'" cy="'+pts[k][1].toFixed(1)+'" r="'+(x.pos===1?6:4.5)+'" class="rl-dot '+(x.pos===1?'rl-w':x.pos<=3?'rl-p':'rl-o')+'" tabindex="0" data-tip="'+tipFor(x)+'"/>').join('')+
   '<text x="'+pl+'" y="'+(Hh-6)+'" class="rl-axis">'+when(rs[0].t)+'</text>'+(rs.length>1?'<text x="'+(W-pr)+'" y="'+(Hh-6)+'" class="rl-axis" text-anchor="end">'+when(rs.at(-1).t)+'</text>':'')+'</svg>';
  const chips='<div class="rl-chips">'+[['all','All races'],...lens.map(l=>[String(l),['Short','Middle','Long'][l]+' races'])].map(([k,l])=>'<button class="small'+(logLen===k?' primary':'')+'" onclick="logLen=\''+k+'\';profile('+h.id+')">'+l+'</button>').join('')+'</div>';
  const wins=rs.filter(x=>x.pos===1).length,earned=rs.reduce((a,x)=>a+x.gross,0);
  return '<h3 style="margin-top:22px">Race log</h3>'+small('Each point is one race. Higher means the horse ran better that day. Hover or tap a point for the result.')+chips+svg+
-  '<div class="rl-legend"><span><i style="background:#c9962b"></i>Won</span><span><i style="background:#4d7a52"></i>2nd–3rd</span><span><i style="background:#9a8a6a"></i>Unplaced</span><span class="rl-sum">'+rs.length+' race'+(rs.length===1?'':'s')+' · '+wins+' win'+(wins===1?'':'s')+' · '+money(earned)+' won</span></div>'+
+  '<div class="rl-legend"><span><i class="rl-w"></i>Won</span><span><i class="rl-p"></i>2nd–3rd</span><span><i class="rl-o"></i>Unplaced</span><span class="rl-sum">'+rs.length+' race'+(rs.length===1?'':'s')+' · '+wins+' win'+(wins===1?'':'s')+' · '+money(earned)+' won</span></div>'+
   '<div class="rl-list">'+rs.slice().reverse().map(x=>'<div><b>'+(x.gross?money(x.gross)+' won':'No prize')+' | '+ORD[x.pos-1]+'/'+x.n+'</b><span>'+meets[x.i].name+' · '+when(x.t)+'</span></div>').join('')+'</div>'}
 
 /* ---------- Compare horses ---------- */
@@ -1866,7 +1891,7 @@ function nbSave(v){S.notebook=v;clearTimeout(nbTimer);nbTimer=setTimeout(save,40
 function nbStamp(){const t=document.getElementById('nb-text');if(!t)return;const stamp=(t.value&&!t.value.endsWith('\n')?'\n':'')+'— '+date()+', year '+(year()+1)+' —\n';t.value+=stamp;nbSave(t.value);t.focus();t.selectionStart=t.selectionEnd=t.value.length}
 // The notebook icon can be dragged anywhere on screen; a tap without dragging opens it.
 function toolbelt(){const p=S.nbPos;return '<div class="toolbelt">'+'<button class="tool nb-tool" id="nb-tool"'+(p?' style="position:fixed;left:'+p.x+'%;top:'+p.y+'%"':'')+' title="Ranch notebook (drag to move)" aria-label="Ranch notebook"><span class="tool-ico">✎</span><span>Notebook</span></button>'+
- '<button class="tool" onclick="compareTool()" aria-label="Compare horses"><span class="tool-ico">⚖</span><span>Compare</span></button></div>'}
+ '<button class="tool" onclick="compareTool()" aria-label="Compare horses"><span class="tool-ico">⚖</span><span>Compare</span></button>'+(n=>'<button class="tool" onclick="thisWeek()" aria-label="This week"><span class="tool-ico">☰</span><span>This week</span>'+(n?'<em class="tool-badge">'+n+'</em>':'')+'</button>')(weekItems().length)+'<button class="tool" onclick="settingsModal()" aria-label="Settings"><span class="tool-ico">⚙</span><span>Settings</span></button></div>'}
 (function(){let drag=null;
  document.addEventListener('pointerdown',e=>{const b=e.target.closest?.('#nb-tool');if(!b)return;const r=b.getBoundingClientRect();drag={b,dx:e.clientX-r.left,dy:e.clientY-r.top,x0:e.clientX,y0:e.clientY,moved:false};b.setPointerCapture(e.pointerId)});
  document.addEventListener('pointermove',e=>{if(!drag)return;if(Math.hypot(e.clientX-drag.x0,e.clientY-drag.y0)>6)drag.moved=true;if(!drag.moved)return;const b=drag.b,x=Math.max(0,Math.min(innerWidth-b.offsetWidth,e.clientX-drag.dx)),y=Math.max(0,Math.min(innerHeight-b.offsetHeight,e.clientY-drag.dy));Object.assign(b.style,{position:'fixed',left:x+'px',top:y+'px'})});
@@ -1892,6 +1917,323 @@ function fireSigns(h,j){
    if(h.fireEv===1)note((j?.name||'Your jockey')+' says '+h.name+' didn’t fight like '+(h.sex==='Mare'?'she':'he')+' used to.');
    if(h.fireEv===3){note('Your riders are sure of it now: '+h.name+' has lost '+pr(h)+' fire for racing.');notice(h,'Alpha','lost '+pr(h)+' fire after a defeat, the way a pack leader does')}}}
  else if(h.fireEv){h.fireEv=0;note((j?.name||'Your jockey')+' says '+h.name+' ran with '+pr(h)+' old fire today.')}}
+
+/* =====================================================================
+   Bigger update: settings, save files, staff, events, yearling sales,
+   awards, season goals, the week's to-do list, breeding planner, herd
+   table, pedigree chart, market filters, tips, Advance to, and running
+   two of your horses in the same race.
+   ===================================================================== */
+const tutActive=()=>S.tut>=0&&S.tut<tour.length;
+const ago=n=>n===1?'1 week':n+' weeks';
+
+
+/* ---------- Settings (shared by every save in this browser) ---------- */
+const SETTINGS_KEY='bridle-bloom-settings';
+let settings=(()=>{try{return {text:1,motion:true,cb:false,speed:1,...JSON.parse(localStorage.getItem(SETTINGS_KEY)||'{}')}}catch(e){return {text:1,motion:true,cb:false,speed:1}}})();
+function applySettings(){const b=document.body;b.style.zoom=settings.text===1?'':String(settings.text);b.classList.toggle('reduce-motion',!settings.motion);b.classList.toggle('cb',!!settings.cb)}
+function setSetting(k,v){settings[k]=v;try{localStorage.setItem(SETTINGS_KEY,JSON.stringify(settings))}catch(e){}applySettings();settingsModal()}
+function settingsModal(){
+ const opt=(k,v,l)=>'<button class="small'+(settings[k]===v?' primary':'')+'" onclick="setSetting(\''+k+'\','+JSON.stringify(v).replace(/"/g,'&quot;')+')">'+l+'</button>';
+ modal('Settings',small('These apply to every ranch in this browser.')+
+  '<div class="set-row"><b>Text size</b><div>'+opt('text',1,'Normal')+opt('text',1.1,'Large')+opt('text',1.2,'Larger')+'</div></div>'+
+  '<div class="set-row"><b>Animations</b><div>'+opt('motion',true,'On')+opt('motion',false,'Reduced')+'</div></div>'+
+  '<div class="set-row"><b>Colors</b><div>'+opt('cb',false,'Standard')+opt('cb',true,'Colorblind-friendly')+'</div></div>'+
+  '<div class="set-row"><b>Race speed</b><div>'+opt('speed',1,'Normal')+opt('speed',2,'2×')+opt('speed',4,'4×')+'</div></div>'+
+  small('You can still pause or change speed during a race.'))}
+applySettings();
+
+/* ---------- Difficulty (chosen when a ranch starts, then locked) ---------- */
+function newRanchAsk(i){
+ if(i==null)i=[0,1,2].find(k=>!readSlot(k));if(i==null)return showLoad('replace');
+ const card=(k,d)=>'<button class="diff-card" onclick="newRanch('+i+',\''+k+'\')"><b>'+d.name+'</b><span>'+d.blurb+'</span><small>Start with '+money(d.cash)+'</small></button>';
+ modal('Choose your difficulty',small('Difficulty is locked once the ranch starts.')+'<div class="diff-grid">'+Object.entries(DIFF).map(([k,d])=>card(k,d)).join('')+'</div>')}
+
+/* ---------- Save files: export and import ---------- */
+function exportSlot(i){
+ const d=readSlot(i);if(!d)return;const m=slotSummary(d),y=Math.floor(d.tick/16)+1;
+ const name=('Bridle and Bloom '+m.title.replace(/^Briarwood · /,'')+' Year '+y).replace(/[^\p{L}\p{N} ._-]/gu,'').trim()+'.json';
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(d)],{type:'application/json'}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('Saved '+name)}
+function importPick(){const inp=document.createElement('input');inp.type='file';inp.accept='.json,application/json';inp.onchange=()=>{const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>importData(rd.result);rd.readAsText(f)};inp.click()}
+let importBuf=null;
+function importData(txt){
+ let d;try{d=JSON.parse(txt)}catch(e){return toast('That file isn’t a Bridle & Bloom save.')}
+ if(!d||d.v!==1||!Array.isArray(d.horses)||typeof d.tick!=='number')return toast('That file isn’t a Bridle & Bloom save.');
+ importBuf=d;const free=[0,1,2].find(k=>!readSlot(k));if(free!=null)return importTo(free);
+ modal('Choose a slot to replace',small('All three slots are full. The ranch in the slot you pick will be replaced, which can’t be undone.')+[0,1,2].map(i=>{const m=slotSummary(readSlot(i));return '<div class="record"><b>Slot '+(i+1)+' · '+m.title+'</b>'+small(m.line)+button('Replace with the imported ranch','importTo('+i+')','small danger')+'</div>'}).join(''))}
+function importTo(i){if(!importBuf)return;const d={...importBuf,slot:i};try{localStorage.setItem(slotKey(i),JSON.stringify(d))}catch(e){return toast('Couldn’t save: browser storage is full.')}importBuf=null;closeModal();loadMode='load';view='load';render();toast('Ranch imported into slot '+(i+1)+'.')}
+
+/* ---------- Staff: head trainer, farrier and vet ---------- */
+// Facilities set the ceiling; staff do the work. A vet or farrier can’t use more skill than the vet clinic supports,
+// and a head trainer can’t use more than your stable blocks support.
+const STAFF_ROLES={trainer:{name:'Head trainer',what:'Every workout builds more, and your staff spot trait signs more often.'},farrier:{name:'Farrier',what:'Keeps hooves sound: fewer injuries from Shelly Feet, less soundness lost to injuries, and seasonal hoof checks that can spot Shelly Feet.'},vet:{name:'Vet',what:'Fewer injuries, faster recovery, more successful breedings and longer lives.'}};
+const staffCap=role=>role==='trainer'?3+S.barn*1.4:3+S.vet*3.5;
+const staffEff=role=>{const p=S.staff?.[role];return p?Math.min(p.skill,staffCap(role)):0};
+const vetPow=()=>staffEff('vet')/3;
+const staffWages=()=>Object.values(S.staff||{}).reduce((n,p)=>n+(p?p.wage:0),0);
+function newStaff(role){const sk=rint(2,9);return {id:++S.seq,role,name:pick(firstNames)+' '+pick(lastNames),skill:sk,wage:6+sk*3}}
+function staffPool(){if(!S.staffPool||S.staffPool.tick+16<=S.tick||!S.staffPool.list?.length){S.staffPool={tick:S.tick,list:Object.keys(STAFF_ROLES).flatMap(r=>[newStaff(r),newStaff(r)])}}return S.staffPool.list}
+function hireStaff(id){const p=staffPool().find(x=>x.id===id);if(!p)return;const cost=p.wage*4;if(S.cash<cost)return toast('Not enough cash for the hiring fee.');pay('Staff hiring',-cost);S.staff=S.staff||{};if(S.staff[p.role])note(S.staff[p.role].name+' was replaced as your '+STAFF_ROLES[p.role].name.toLowerCase()+'.');S.staff[p.role]={...p,since:S.tick};S.staffPool.list=S.staffPool.list.filter(x=>x.id!==id);note('You hired '+p.name+' as your '+STAFF_ROLES[p.role].name.toLowerCase()+'.');save();render();toast(p.name+' starts this week.')}
+function fireStaff(role){const p=S.staff?.[role];if(!p)return;note(p.name+' is no longer your '+STAFF_ROLES[role].name.toLowerCase()+'.');S.staff[role]=null;save();render()}
+function staffPanel(){
+ const pool=staffPool(),row=(role)=>{const R=STAFF_ROLES[role],p=S.staff?.[role],cap=staffCap(role),capNote=role==='trainer'?'Your '+(S.barn+1)+' stable block'+(S.barn?'s':'')+' let a trainer use skill up to '+Math.floor(cap)+'.':'Your '+['basic','clinic','specialist'][S.vet]+' vet clinic lets staff use skill up to '+Math.floor(cap)+'.';
+  return '<div class="staff-role"><div class="sectionhead"><h3>'+R.name+'</h3>'+(p?badge('Skill '+p.skill+(p.skill>cap?' (using '+Math.floor(cap)+')':''),'green'):badge('Not hired'))+'</div>'+small(R.what+' '+capNote)+
+   (p?'<div class="row"><div><b>'+p.name+'</b><div class="sub">'+money(p.wage)+' a week</div></div>'+button('Let go','fireStaff(\''+role+'\')','small')+'</div>':'')+
+   pool.filter(c=>c.role===role).map(c=>'<div class="row"><div><b>'+c.name+'</b><div class="sub">Skill '+c.skill+(c.skill>cap?' (your facilities cap it at '+Math.floor(cap)+')':'')+' · '+money(c.wage)+' a week</div></div>'+action((p?'Replace':'Hire')+' · '+money(c.wage*4),'hireStaff('+c.id+')','small',S.cash<c.wage*4?'Not enough cash.':'')+'</div>').join('')+'</div>'};
+ return '<div class="panel"><div class="kicker">Staff</div><h2>Your team</h2>'+small('Facilities set the ceiling and staff do the work: a skilled vet needs a good clinic to use all of that skill. New candidates apply each year. The hiring fee is four weeks’ wages, and wages are part of the weekly bill.')+Object.keys(STAFF_ROLES).map(row).join('')+'</div>'}
+function staffWeek(){
+ const f=staffEff('farrier');if(f&&week()===1)for(const h of herd())if(h.genes.includes('Shelly Feet')&&Math.random()<f/12)notice(h,'Shelly Feet','had thin hoof walls at the farrier’s seasonal check')}
+
+/* ---------- Ranch events, about once a season ---------- */
+function scheduleEvent(){S.nextEvent=(Math.floor(S.tick/4)+1)*4+rint(0,3)}
+function eventWeek(){
+ if(S.slot==null)return;if(S.nextEvent==null){scheduleEvent();return}
+ if(S.tick<4||S.tick<S.nextEvent||S.pendingEvent)return;scheduleEvent();
+ const hs=herd(),racers=hs.filter(h=>age(h)>=2&&age(h)<=9&&!h.rested),pool=[];
+ if(hs.some(h=>age(h)>=1))pool.push('colic');
+ if(hs.some(h=>value(h)>300))pool.push('buyer');
+ pool.push('storm','visitors');
+ if(racers.length&&season()!==3)pool.push('match');
+ const k=pick(pool);let ev={k,tick:S.tick};
+ if(k==='colic')ev.hid=pick(hs.filter(h=>age(h)>=1)).id;
+ if(k==='buyer'){const h=hs.slice().sort((a,b)=>value(b)-value(a))[rint(0,Math.min(2,hs.length-1))];ev.hid=h.id;ev.offer=Math.round(value(h)*rnd(1.3,1.6))}
+ if(k==='match'){const h=racers.sort((a,b)=>b.cond-a.cond)[0],r=S.rivals.filter(x=>x.farm<4&&rivalAge(x)>=2&&rivalAge(x)<=9).sort((a,b)=>b.core-a.core)[rint(0,3)];if(!r)return;ev.hid=h.id;ev.rid=r.id;ev.stake=200}
+ S.pendingEvent=ev;note('Something needs your attention at the ranch. Open “This week” to decide.')}
+function showEvent(){
+ const ev=S.pendingEvent;if(!ev)return;const h=H(ev.hid);
+ if(ev.k==='colic'){if(!h||h.owner!=='ranch'){S.pendingEvent=null;return}const cost=Math.round(60*(1-.25*Math.min(1,vetPow()/3)));
+  modal('Colic in the barn',small(h.name+' is pawing at the ground and won’t eat. It looks like colic, a painful gut problem that can turn serious fast.')+'<div class="actions">'+action('Call the vet · '+money(cost),'evChoose(\'vet\')','primary',S.cash<cost?'Not enough cash.':'')+button('Walk '+(h.sex==='Mare'?'her':'him')+' and wait','evChoose(\'wait\')','small')+'</div>'+small('Calling the vet almost always ends well. Waiting usually works, but not always.'))}
+ if(ev.k==='buyer'){if(!h||h.owner!=='ranch'){S.pendingEvent=null;return}modal('An offer for '+h.name,small('A buyer from out of state has seen '+h.name+' and offers <b>'+money(ev.offer)+'</b>, well above '+pr(h)+' market value of '+money(value(h))+'. The offer won’t last.')+'<div class="actions">'+button('Sell for '+money(ev.offer),'evChoose(\'sell\')','primary')+button('Decline','evChoose(\'no\')','small')+'</div>')}
+ if(ev.k==='storm')modal('Storm damage',small('Last night’s storm brought down a stretch of paddock fence. Loose rails are a danger to the horses.')+'<div class="actions">'+action('Repair it now · '+money(50),'evChoose(\'fix\')','primary',S.cash<50?'Not enough cash.':'')+button('Patch it later','evChoose(\'later\')','small')+'</div>')
+ if(ev.k==='visitors')modal('Visitors at the gate',small('A local riding club asks to tour Briarwood. Hosting costs a little, but good word of mouth travels.')+'<div class="actions">'+action('Host them · '+money(30),'evChoose(\'host\')','primary',S.cash<30?'Not enough cash.':'')+button('Not this time','evChoose(\'no\')','small')+'</div>')
+ if(ev.k==='match'){const r=S.rivals.find(x=>x.id===ev.rid);if(!h||!r||h.owner!=='ranch'){S.pendingEvent=null;return}
+  modal('A match race challenge',small(r.ranch+' challenges '+h.name+' to a private match race against their '+r.name+' ('+tt(distances[r.len])+', '+r.wins+' wins). Each side puts up '+money(ev.stake)+', winner takes all.')+small(h.name+': '+Math.round(h.energy)+'% energy, fitness '+Math.round(h.cond)+'. A match race uses 25% energy, counts as '+pr(h)+' race this week, and isn’t a public race.')+'<div class="actions">'+action('Accept the challenge','evChoose(\'race\')','primary',S.cash<ev.stake?'Not enough cash for the stake.':h.raced===S.tick?'Already raced this week.':h.injury>S.tick?'Injured.':'')+button('Decline','evChoose(\'no\')','small')+'</div>')}}
+function evChoose(c){
+ const ev=S.pendingEvent;if(!ev)return closeModal();const h=H(ev.hid);let msg='';S.pendingEvent=null;
+ if(ev.k==='colic'){if(c==='vet'){const cost=Math.round(60*(1-.25*Math.min(1,vetPow()/3)));pay('Vet care',-cost);if(Math.random()<.93+vetPow()*.02){h.energy=Math.max(0,h.energy-30);msg='The vet settled '+h.name+'’s gut. '+cap(pr(h))+' needs a few quiet days.'}else{h.injury=S.tick+3;msg='The vet pulled '+h.name+' through, but '+(h.sex==='Mare'?'she':'he')+' needs three weeks to recover.'}}
+  else{const x=Math.random();if(x<.65){h.energy=Math.max(0,h.energy-40);msg=h.name+' came through it after a long night of walking.'}else if(x<.92){h.injury=S.tick+5;msg=h.name+' got worse before getting better and needs five weeks to recover.'}else{depart(h);msg=h.name+' didn’t survive the colic.'}}}
+ if(ev.k==='buyer'&&c==='sell'&&h?.owner==='ranch'){pay('Horse sales',ev.offer);h.owner='sold';h.listed=false;delete h.routine;h.autoHay=false;msg=h.name+' was sold for '+money(ev.offer)+'.'}
+ if(ev.k==='buyer'&&c!=='sell')msg='You turned down the offer for '+h.name+'.';
+ if(ev.k==='storm'){if(c==='fix'){pay('Repairs',-50);msg='The fence is fixed.'}else{if(Math.random()<.5){const v=pick(herd());if(v){v.injury=S.tick+2;msg=v.name+' cut a leg on the broken fence and needs two weeks of rest.'}}else msg='The patched fence held, this time.'}}
+ if(ev.k==='visitors'){if(c==='host'){pay('Hospitality',-30);if(Math.random()<.6){const r0=S.rep;S.rep++;repUnlocks(r0);msg='The riding club loved the visit. Your reputation grew to '+S.rep+'.'}else msg='The visitors had a lovely day.'}else msg='You kept the gate closed this time.'}
+ if(ev.k==='match'){if(c==='race'){const r=S.rivals.find(x=>x.id===ev.rid),i=r.len,j=mine('race').sort((a,b)=>jStat(b)-jStat(a))[0];
+   const me=(playerStrength(h,j,i)||70)+Math.random()*LUCK,them=rivalStrength({rid:r.id},i)+Math.random()*LUCK;h.energy=Math.max(0,h.energy-25);h.raced=S.tick;
+   if(me>=them){pay('Match races',ev.stake);const r0=S.rep;S.rep++;repUnlocks(r0);h.prestige+=150;msg=h.name+' beat '+r.name+' in the match race and won '+money(ev.stake)+'. Reputation +1.'}
+   else{pay('Match races',-ev.stake);if(h.genes.includes('Alpha')&&!h.broken){h.broken=true;h.alphaRun=0}msg=r.name+' beat '+h.name+' in the match race. You lost the '+money(ev.stake)+' stake.'}}
+  else msg='You declined the match race.'}
+ if(msg)note(msg);save();closeModal();render();if(msg)toast(msg)}
+
+/* ---------- Yearling sales: spring and autumn, week 2 ---------- */
+const saleWeek=()=>season()!==3&&season()!==1&&week()===2;
+function openSale(){
+ if(S.slot==null||!saleWeek()||S.sale?.tick===S.tick)return;
+ for(const h of S.horses)if(h.owner==='sale')h.owner='lost';
+ const studs=S.horses.filter(h=>h.owner==='rival'&&h.sex==='Stallion');const lots=[];
+ for(let k=0;k<4;k++){const sire=pick(studs);if(!sire)break;
+  const dg=[pick(distances),...randomTraits()],dam=addAnc(pick(namesA)+' of '+pick([...farms,...smallRanches]),dg);const D=H(dam);D.sex='Mare';
+  const allele=x=>x.genes[0]===distances[1]?pick([0,1]):distances.indexOf(x.genes[0])/2;
+  const g=[distances[allele(D)+allele(sire)],...passTraits(D.genes.slice(1),sire.genes.slice(1),4,0)];
+  const h=make(newName(),pick(['Mare','Stallion']),1,pick(coats),g,'sale',[dam,sire.id]);
+  if(Math.random()<.6){h.dna=true;h.read=distances.indexOf(h.genes[0])}if(Math.random()<.4)h.heart=true;if(Math.random()<.3)h.scope=true;
+  h.reserve=Math.round(value(h)*.55);h.rivalMax=Math.round(value(h)*rnd(.8,1.5)*(1+traitScore(h)*.3));h.bid=h.reserve;h.lead=null;lots.push(h.id)}
+ S.sale={tick:S.tick,lots};note('The yearling sale is on this week at the market: '+lots.length+' young horses with known pedigrees.')}
+function saleLots(){return S.sale?.tick===S.tick?S.sale.lots.map(H).filter(h=>h&&h.owner==='sale'):[]}
+function saleModal(id){
+ const lots=saleLots();if(!lots.length)return modal('Yearling sale',small('No sale is running this week. Sales run in week 2 of spring and autumn.'));
+ const h=id?H(id):null;
+ if(!h){return modal('Yearling sale',small('Bid against rival ranches for well-bred yearlings. Every lot has its sire’s full record, and some are already tested. Bidding opens at the reserve price.')+lots.map(x=>{const k=knownTraits(x);return '<div class="record row"><div><b>'+x.name+'</b>'+small(x.sex+' · sire '+(H(x.parents[1])?.name||'?')+' ('+farmName(H(x.parents[1])?.farm??0)+') · '+(k.length?k.map(tt).join(', '):'untested'))+'</div><div>'+button('Pedigree','profile('+x.id+')','small')+' '+button('Bid · from '+money(x.bid),'saleModal('+x.id+')','small primary')+'</div></div>'}).join(''))}
+ const step=Math.max(20,Math.round(h.bid*.1)),next=h.lead==='you'?null:h.bid+(h.lead?step:0),room=herd().length+reserved()<capacity();
+ modal('Bidding · '+h.name,small(h.sex+' · 1 yr · '+h.coat)+(h.lead==='you'?'<div class="notice">You lead at <b>'+money(h.bid)+'</b>. '+h.saleLine+'</div>':h.lead?'<div class="notice">'+h.lead+' leads at <b>'+money(h.bid)+'</b>.</div>':'<div class="notice">Opening bid: <b>'+money(h.bid)+'</b>.</div>')+
+  '<div class="actions">'+(h.lead==='you'?'':action('Bid '+money(next),'placeYBid('+h.id+')','primary',!room?'No free stall.':S.cash<next?'Not enough cash.':''))+button('Drop out','dropYBid('+h.id+')','small')+button('Back to the lots','saleModal()','small')+'</div>'+small('Rival ranches drop out once the price passes what they think the horse is worth.'))}
+function placeYBid(id){
+ const h=H(id);if(!h||h.owner!=='sale')return;const step=Math.max(20,Math.round(h.bid*.1));h.bid=h.lead?h.bid+step:h.bid;h.lead='you';
+ const nxt=h.bid+Math.max(20,Math.round(h.bid*.1));
+ if(h.rivalMax>=nxt){h.bid=nxt;h.lead=pick(farms);h.saleLine='';saleModal(id);return}
+ // nobody tops you: sold
+ pay('Yearling sale',-h.bid);h.owner='ranch';S.buys=(S.buys||0)+1;h.notes.unshift('Bought at the yearling sale for '+money(h.bid)+'.');note('You bought '+h.name+' at the yearling sale for '+money(h.bid)+'.');save();closeModal();render();toast('Sold to Briarwood! '+h.name+' is yours for '+money(h.bid)+'.')}
+function dropYBid(id){const h=H(id);if(!h)return;h.owner='lost';note(h.name+' sold to '+(h.lead&&h.lead!=='you'?h.lead:pick(farms))+' at the yearling sale.');save();saleModal()}
+
+/* ---------- Year-end awards ---------- */
+const racePts=(i,pos)=>{const m=meets[i];if(!m||pos>3)return 0;return [10,4,2][pos-1]*(1+(m.cup||0))*(m.maiden?.5:1)};
+function rivalPts(r,y){return (r.yp?.[y])||0}
+function yearAwards(){
+ if(S.slot==null||S.tick%16!==0||S.tick===0||S.awardsYear===year()-1)return;const y=year()-1,lo=y*16,hi=lo+15;S.awardsYear=y;
+ const cands=[];
+ for(const h of S.horses.filter(h=>['ranch','memorial','sold'].includes(h.owner))){const pts=(h.races||[]).filter(x=>x.t>=lo&&x.t<=hi).reduce((n,x)=>n+racePts(x.i,x.pos),0);if(pts>0)cands.push({mine:h.owner==='ranch',name:h.name,id:h.id,ranch:'Briarwood',age:Math.floor((hi-h.born)/16),len:distances.indexOf(h.genes[0]),pts,bred:bredHere(h)})}
+ for(const r of S.rivals){const pts=rivalPts(r,y);if(pts>0)cands.push({mine:false,name:r.name,ranch:r.ranch,age:rivalAge(r),len:r.len,pts,farm:r.farm})}
+ const best=f=>cands.filter(f).sort((a,b)=>b.pts-a.pts)[0];
+ const list=[['Horse of the Year',best(()=>true),1000,2],['Champion 2-Year-Old',best(c=>c.age===2),300,1],['Champion Sprinter',best(c=>c.len===0),300,1],['Champion Miler',best(c=>c.len===1),300,1],['Champion Stayer',best(c=>c.len===2),300,1]];
+ const br={Briarwood:cands.filter(c=>c.bred).reduce((n,c)=>n+c.pts,0)};for(const c of cands)if(c.farm!=null&&c.farm<4)br[c.ranch]=(br[c.ranch]||0)+c.pts;
+ const lb=Object.entries(br).sort((a,b)=>b[1]-a[1])[0];
+ const out=[];
+ for(const [cat,w,prize,rep] of list){if(!w)continue;out.push({cat,name:w.name,ranch:w.ranch,mine:w.mine});if(w.mine){pay('Awards',prize);const r0=S.rep;S.rep+=rep;repUnlocks(r0);const h=H(w.id);(h.awards=h.awards||[]).push(cat+' · year '+(y+1));note(w.name+' was named '+cat+' for year '+(y+1)+'. Prize: '+money(prize)+', reputation +'+rep+'.')}}
+ if(lb&&lb[1]>0){out.push({cat:'Leading Breeder',name:lb[0],ranch:lb[0],mine:lb[0]==='Briarwood'});if(lb[0]==='Briarwood'){pay('Awards',500);const r0=S.rep;S.rep++;repUnlocks(r0);note('Briarwood is the Leading Breeder for year '+(y+1)+'. Prize: '+money(500)+'.')}}
+ (S.awards=S.awards||[]).unshift({y:y+1,out});S.awards=S.awards.slice(0,30);S.pendingAwards=y+1}
+function showAwards(){
+ const a=(S.awards||[]).find(x=>x.y===S.pendingAwards);S.pendingAwards=null;save();if(!a)return;
+ modal('Year '+a.y+' awards',small('The racing season’s champions, chosen from every race of the year.')+'<div class="awards">'+a.out.map(o=>'<div class="award'+(o.mine?' mine':'')+'"><span>'+o.cat+'</span><b>'+o.name+'</b><small>'+o.ranch+'</small></div>').join('')+'</div>'+(a.out.some(o=>o.mine)?small('Briarwood’s winners earn cash prizes and reputation.'):small('No Briarwood winners this year. Big races count most, so aim higher next year.')))}
+function awardsPanel(){const a=S.awards||[];if(!a.length)return '';return '<div class="panel"><h2>Year-end awards</h2>'+a.slice(0,6).map(x=>'<div class="record"><b>Year '+x.y+'</b>'+small(x.out.map(o=>o.cat+': '+(o.mine?'<b>'+o.name+'</b>':o.name)+' ('+o.ranch+')').join(' · '))+'</div>').join('')+'</div>'}
+
+/* ---------- Season goals ---------- */
+const GOAL_T=[
+ {k:'wins',label:n=>'Win '+n+' race'+(n>1?'s':''),n:[1,2,3],r:[100,150,250],race:true},
+ {k:'stakes',label:()=>'Win a stakes race (Willow Vale or bigger)',n:[1],r:[300],race:true},
+ {k:'top3',label:n=>'Finish 1st, 2nd or 3rd '+n+' times',n:[3,4,5],r:[120,150,200],race:true},
+ {k:'purse',label:n=>'Earn '+money(n)+' in prize money',n:[600,1200,2500],r:[150,250,400],race:true},
+ {k:'foals',label:()=>'Have a foal born',n:[1],r:[120]},
+ {k:'proven',label:()=>'Prove a new trait in one of your horses',n:[1],r:[120]},
+ {k:'hauls',label:n=>'Haul hay '+n+' times',n:[4,8],r:[60,100]},
+ {k:'buys',label:()=>'Buy a horse at the market or a yearling sale',n:[1],r:[80]}];
+function goalVal(k){if(k==='wins')return S.wins||0;if(k==='stakes')return S.stakesWins||0;if(k==='top3')return S.top3||0;if(k==='purse')return S.gross||0;if(k==='foals')return S.foals||0;if(k==='hauls')return S.hauls||0;if(k==='buys')return S.buys||0;
+ if(k==='proven'){let n=0;for(const h of S.horses)if(['ranch','memorial'].includes(h.owner))n+=knownTraits(h).length+Object.values(h.ev||{}).filter(v=>v>=3).length;return n}return 0}
+function newGoals(){
+ if(S.slot==null)return;const pool=GOAL_T.filter(t=>!t.race||season()!==3).sort(()=>Math.random()-.5).slice(0,3),stage=Math.min(2,Math.floor(year()/2));
+ S.goals={season:Math.floor(S.tick/4),list:pool.map(t=>{const lv=Math.min(t.n.length-1,stage);return {k:t.k,label:t.label(t.n[lv]),target:t.n[lv],start:goalVal(t.k),reward:t.r[lv],done:false}})}}
+function goalsWeek(){if(S.slot==null)return;if(!S.goals||S.goals.season!==Math.floor(S.tick/4))newGoals()}
+function checkGoals(){if(S.slot==null||!S.goals)return;for(const g of S.goals.list)if(!g.done&&goalVal(g.k)-g.start>=g.target){g.done=true;pay('Season goals',g.reward);note('Season goal complete: '+g.label+'. Reward: '+money(g.reward)+'.');achQueue.push('Season goal · +'+money(g.reward));achToast()}}
+function goalsHtml(){if(!S.goals)return '';return S.goals.list.map(g=>{const p=Math.min(g.target,goalVal(g.k)-g.start);return '<div class="goal'+(g.done?' done':'')+'"><div><b>'+(g.done?'✓ ':'')+g.label+'</b><div class="sub">'+(g.k==='purse'?money(Math.max(0,p))+' of '+money(g.target):Math.max(0,p)+' of '+g.target)+' · reward '+money(g.reward)+'</div></div><span class="bar"><i style="width:'+Math.max(0,p)/g.target*100+'%"></i></span></div>'}).join('')}
+
+/* ---------- This week: everything that needs attention ---------- */
+function weekItems(){
+ const out=[],hs=herd();
+ if(S.pendingEvent)out.push(['event','A ranch event needs your decision.','showEvent()','Decide']);
+ if(saleLots().length)out.push(['sale','The yearling sale is on this week ('+saleLots().length+' lots).','saleModal()','Go to the sale']);
+ for(const i of meets.map((m,i)=>i).filter(i=>openMeet(i)&&!ranNow(i)&&!(S.entered?.tick===S.tick&&S.entered.races.includes(i))&&!meetIssue(null,i))){
+  const fits=hs.filter(h=>fit(h)&&!meetIssue(h,i)).sort((a,b)=>(knownLength(b)===meets[i].len)-(knownLength(a)===meets[i].len)||b.energy-a.energy).slice(0,2);
+  if(fits.length)out.push(['race',meets[i].name+' runs this week. Good fits: '+fits.map(h=>h.name+' ('+Math.round(h.energy)+'% energy'+(knownLength(h)===meets[i].len?', right length':'')+')').join(', ')+'.','goEnter('+i+','+fits[0].id+')','Enter'])}
+ for(const j of mine())if(j.contract.ends-S.tick<=8)out.push(['contract',j.name+'’s contract ends in '+ago(j.contract.ends-S.tick)+(j.rivalBid?'. '+farms[j.rivalBid.team]+' has made an offer.':'.'),"go('Jockeys')",'Jockeys'])
+ for(const h of hs)if(h.preg&&h.preg.due-S.tick<=3)out.push(['foal',h.name+'’s foal is due in '+ago(Math.max(1,h.preg.due-S.tick))+'.','profile('+h.id+')','Open'])
+ for(const h of hs)if(h.unnamed)out.push(['name','A new foal needs a name.','profile('+h.id+')','Name'])
+ const hurt=hs.filter(h=>h.injury>S.tick);if(hurt.length)out.push(['injury','Recovering: '+hurt.map(h=>h.name+' ('+ago(h.injury-S.tick)+')').join(', ')+'. Swimming speeds recovery.',"go('My stable')",'Stable'])
+ const idle=hs.filter(h=>age(h)>=2&&age(h)<=9&&!h.rested&&h.trained!==S.tick&&h.raced!==S.tick&&!h.routine&&!(h.injury>S.tick));if(idle.length)out.push(['work',idle.length+' racehorse'+(idle.length>1?'s haven’t':' hasn’t')+' worked out this week and no routine is set: '+idle.slice(0,4).map(h=>h.name).join(', ')+(idle.length>4?'…':'')+'.',"go('My stable')",'Stable'])
+ return out}
+function goEnter(i,hid){closeModal();raceTab='enter';meet=i;runner=hid;go('Race day');drawer=true;render()}
+function thisWeek(){const items=weekItems();tipOnce('week','“This week” gathers everything that needs you: races your horses suit, contracts, foals, events and goals.');
+ modal('This week · '+date(),(items.length?items.map(([k,t,f,l])=>'<div class="todo todo-'+k+'"><span>'+t+'</span>'+button(l,f,'small'+(k==='event'?' primary':''))+'</div>').join(''):small('Nothing urgent. A quiet week at Briarwood.'))+
+  '<h3 style="margin-top:18px">Season goals</h3>'+(goalsHtml()||small('New goals arrive at the start of each season.')))}
+
+/* ---------- Advance to… ---------- */
+function stopAdvance(){return !!(S.pendingEvent||S.pendingAwards||herd().some(h=>h.unnamed)||saleLots().length)}
+function advanceTo(){
+ const opts=[],add=(label,w)=>{if(w>0)opts.push([label,w])};
+ add('Next week',1);add('Next season',4-S.tick%4);
+ const due=herd().filter(h=>h.preg).map(h=>h.preg.due-S.tick).filter(n=>n>0);if(due.length)add('Next foaling',Math.min(...due));
+ for(let w=1;w<=32;w++){const t=S.tick+w,wk=t%4+1,se=Math.floor(t/4)%4;if((se===0||se===2)&&wk===2){add('Next yearling sale',w);break}}
+ for(const i of [3,7,9]){for(let w=1;w<=16;w++){const save_t=S.tick;S.tick+=w;const open=meets[i].when();S.tick=save_t;if(open){add('The '+meets[i].name,w);break}}}
+ const ctr=mine().map(j=>j.contract.ends-S.tick-8).filter(n=>n>0);if(ctr.length)add('Next contract decision',Math.min(...ctr));
+ opts.sort((a,b)=>a[1]-b[1]);
+ modal('Advance to…',small('Skips ahead week by week, paying each week’s bills. It stops early if something needs you: an event, a newborn foal, awards or a yearling sale.')+opts.map(([l,w])=>'<div class="row record"><div><b>'+l+'</b><div class="sub">'+ago(w)+' · about '+money((upkeep()+(S.loan?.pay||0)+weeklyWages())*w)+' in bills</div></div>'+button('Go','advance('+w+')','small primary')+'</div>').join(''))}
+function afterWeek(){if(S.pendingAwards)return setTimeout(showAwards,150);if(S.pendingEvent)return setTimeout(showEvent,150);if(saleLots().length&&!S.saleSeen){S.saleSeen=S.tick;setTimeout(()=>saleModal(),150)}}
+
+/* ---------- Breeding planner ---------- */
+let planMare=0,planLen='any';
+function carryP(h,t){if(knownTraits(h).includes(t))return 1;const ev=h.ev?.[t]||0;if(ev>=3)return .95;return Math.min(.9,Math.max(ev*.25,(odds(h)[t]||0)/100))}
+function passP(m,s,t){const a=carryP(m,t),b=carryP(s,t),bonus=.04*(S.pens||0);return Math.min(1,a*b*(.75+bonus)+a*(1-b)*(.5+bonus)+(1-a)*b*(.5+bonus))}
+function lenP(m,s){const a=knownLength(m),b=knownLength(s);if(a==null||b==null)return null;const al=i=>i===1?[0,1]:[i/2],c=[0,0,0];for(const x of al(a))for(const y of al(b))c[x+y]+=1/(al(a).length*al(b).length);return c}
+function planner(){
+ const ms=herd().filter(h=>h.sex==='Mare'&&breedable(h));if(!ms.length)return modal('Breeding planner',small('No mare is ready to breed. Mares can be bred from age 3 to 20, when healthy and not already in foal.'));
+ if(!ms.some(h=>h.id===planMare))planMare=ms[0].id;const m=H(planMare);tipOnce('planner','The planner ranks every stallion for this mare. Odds only use what’s been proven or seen, so test your horses to sharpen them.');
+ const ss=S.horses.filter(h=>['ranch','rival'].includes(h.owner)&&h.sex==='Stallion'&&breedable(h));
+ const rows=ss.map(s=>{const rel=shared(m,s),lock=s.owner==='rival'&&S.rep<s.farm*2,lp=lenP(m,s),bh=passP(m,s,'Big Heart'),defs=NEG_TRAITS.map(t=>[t,passP(m,s,t)]).filter(([,p])=>p>.02),risk=defs.reduce((n,[,p])=>Math.max(n,p),0);
+  const target=planLen==='any'?1:lp?lp[+planLen]:.33,score=(rel||lock?-9:0)+target*1.5+bh-risk;return {s,rel,lock,lp,bh,defs,score,cost:s.owner==='rival'?fee(s):HOME_COVER}}).sort((a,b)=>b.score-a.score);
+ const pct=x=>Math.round(x*100)+'%';
+ modal('Breeding planner',small('Pick a mare to see every stallion ranked for her. Odds use only proven or observed traits, so untested horses may carry more than shown.')+
+  '<div class="cmp-chips">'+ms.map(x=>'<button class="small'+(x.id===planMare?' primary':'')+'" onclick="planMare='+x.id+';planner()">'+x.name+'</button>').join('')+'</div>'+
+  '<div class="cmp-chips"><span class="sub">Breeding for:</span>'+[['any','Any length'],['0','Short races'],['1','Middle races'],['2','Long races']].map(([k,l])=>'<button class="small'+(planLen===k?' primary':'')+'" onclick="planLen=\''+k+'\';planner()">'+l+'</button>').join('')+'</div>'+
+  '<div class="cmp-wrap"><table class="pairs plan"><tr><th>Stallion</th><th>Foal’s race length</th><th>Big Heart</th><th>Defect risk</th><th></th></tr>'+rows.map(r=>'<tr class="'+(r.rel||r.lock?'blocked':'')+'"><td><b>'+r.s.name+'</b><div class="sub">'+(r.s.owner==='rival'?farmName(r.s.farm):'Your stallion')+' · '+money(r.cost)+'</div></td>'+
+   '<td>'+(r.lp?['S','M','L'].map((l,k)=>r.lp[k]?l+' '+pct(r.lp[k]):'').filter(Boolean).join(' · '):'<span class="sub">Unknown: breeze or DNA test both</span>')+'</td><td><b>'+pct(r.bh)+'</b></td>'+
+   '<td>'+(r.defs.length?r.defs.map(([t,p])=>tt(t)+' '+pct(p)).join('<br>'):'<span class="sub">None known</span>')+'</td>'+
+   '<td>'+(r.rel?'<span class="sub">Related through '+H(r.rel).name+'</span>':r.lock?'<span class="sub">Needs reputation '+r.s.farm*2+'</span>':button('Choose','planPick('+r.s.id+')','small primary'))+'</td></tr>').join('')+'</table></div>')}
+function planPick(sid){mare=planMare;sire=sid;closeModal();go('Breeding');drawer=true;render();toast('Pairing set up in the breeding book.')}
+
+/* ---------- Herd table and labels ---------- */
+let stableView='cards',herdSort='age',herdDir=-1,herdFilter='all';
+const TAGS=['','Keep','Sell','Racing','Broodmare'];
+function setTag(id,v){const h=H(id);if(h){h.tag=v;save()}render();if(dialogHorse===id)profile(id)}
+function bhCell(h){if(knownTraits(h).includes('Big Heart'))return '<b class="yes">Yes</b>';if(h.heart)return '<span class="sub">No</span>';const e=h.ev?.['Big Heart']||0;return e?'<span class="sub">Suspected '+e+'/3</span>':'<span class="sub">?</span>'}
+function defCell(h){const k=knownTraits(h).filter(t=>NEG_TRAITS.includes(t)),sus=Object.entries(h.ev||{}).filter(([t,n])=>NEG_TRAITS.includes(t)&&n>0&&!k.includes(t)).map(([t])=>t+'?');const list=[...k,...sus];return list.length?'<span class="neg-t">'+list.join(', ')+'</span>':'<span class="sub">'+(h.scope?'None found':'Not scoped')+'</span>'}
+function herdTable(){
+ const F={all:()=>true,racing:h=>age(h)>=2&&age(h)<=9&&!h.rested,breeding:h=>breedable(h),young:h=>age(h)<2};for(const t of TAGS.filter(Boolean))F['tag-'+t]=h=>h.tag===t;
+ const key={name:h=>h.name,age:h=>age(h),len:h=>knownLength(h)??9,fit:h=>h.cond,sound:h=>snd(h),energy:h=>h.energy,value:h=>value(h),tag:h=>h.tag||'zz'};
+ const hs=herd().filter(F[herdFilter]||F.all).sort((a,b)=>{const x=key[herdSort](a),y=key[herdSort](b);return (x>y?1:x<y?-1:0)*herdDir});
+ const th=(k,l)=>'<th onclick="herdSort===\''+k+'\'?herdDir*=-1:(herdSort=\''+k+'\',herdDir=-1);render()" class="sortable">'+l+(herdSort===k?(herdDir<0?' ▾':' ▴'):'')+'</th>';
+ const fam=h=>{const d=H(h.parents?.[0]),s=H(h.parents?.[1]);return [s?'by '+s.name:'',d?'out of '+d.name:''].filter(Boolean).join(', ')||'<span class="sub">—</span>'};
+ return '<div class="cmp-chips">'+[['all','All'],['racing','Racing age'],['breeding','Can breed'],['young','Foals & yearlings'],...TAGS.filter(Boolean).map(t=>['tag-'+t,t])].map(([k,l])=>'<button class="small'+(herdFilter===k?' primary':'')+'" onclick="herdFilter=\''+k+'\';render()">'+l+'</button>').join('')+'</div>'+
+  '<div class="cmp-wrap"><table class="herd"><tr>'+th('name','Horse')+th('age','Age')+th('len','Length')+'<th>Big Heart</th><th>Defects</th><th>Family</th>'+th('fit','Fit')+th('sound','Sound')+th('energy','Energy')+th('value','Value')+th('tag','Label')+'</tr>'+
+  hs.map(h=>'<tr><td><b class="link" onclick="profile('+h.id+')">'+h.name+'</b><div class="sub">'+h.sex+' · '+label(h)+'</div></td><td>'+age(h)+'</td><td>'+(knownLength(h)!=null?['Short','Middle','Long'][knownLength(h)]:'<span class="sub">?</span>')+'</td><td>'+bhCell(h)+'</td><td>'+defCell(h)+'</td><td class="sub-cell">'+fam(h)+'</td><td>'+Math.round(h.cond)+'</td><td>'+Math.round(snd(h))+'</td><td>'+Math.round(h.energy)+'%</td><td>'+money(value(h))+'</td>'+
+   '<td><select onchange="setTag('+h.id+',this.value)">'+TAGS.map(t=>'<option value="'+t+'"'+((h.tag||'')===t?' selected':'')+'>'+(t||'—')+'</option>').join('')+'</select></td></tr>').join('')+'</table></div>'+(hs.length?'':small('No horses match this filter.'))}
+function stableView_(){return '<div class="race-tabs">'+button('Cards',"stableView='cards';render()",'small'+(stableView==='cards'?' primary':''))+button('Table',"stableView='table';render()",'small'+(stableView==='table'?' primary':''))+'</div>'}
+
+/* ---------- Pedigree chart: four generations, shared ancestors highlighted ---------- */
+function pedigreeTree(h,hl){
+ const node=([id,role],gen)=>{const a=H(id);if(!a)return '<div class="ped-node empty g'+gen+'">'+role+' · unknown</div>';const k=knownTraits(a);
+  return '<div class="ped-node g'+gen+(hl?.has(id)?' shared':'')+'"'+(['ranch','rival','auction','sale','memorial','sold'].includes(a.owner)?' onclick="profile('+a.id+')" role="button"':'')+'><b>'+a.name+'</b><small>'+role+(a.owner==='rival'?' · '+farmName(a.farm):'')+'</small>'+(k.length?'<span class="ped-tr">'+k.slice(0,4).map(t=>'<i>'+t+'</i>').join('')+'</span>':'')+'</div>'};
+ const gen=[[[h.id,'']]];for(let g=1;g<4;g++)gen.push(gen[g-1].flatMap(([id])=>{const p=H(id)?.parents||[];return p.length>=2?[[p[1],'Sire'],[p[0],'Dam']]:[[p[0]??null,p[0]?'Parent':'Sire'],[null,'Dam']]}));
+ if(!gen[1].some(x=>x[0]))return small('No family records survive for this horse.');
+ return '<div class="ped-wrap"><div class="ped">'+[1,2,3].map(g=>'<div class="ped-col">'+gen[g].map(id=>node(id,g)).join('')+'</div>').join('')+'</div></div>'+(hl?.size?small('<b>Highlighted:</b> ancestors shared by both parents. A pairing that shares one within three generations can’t be bred.'):'')}
+
+/* ---------- Market filters ---------- */
+let mkFilter='all',mkSort='price';
+function marketFilters(hs){
+ const F={all:()=>true,s:h=>knownLength(h)===0,m:h=>knownLength(h)===1,l:h=>knownLength(h)===2,bh:h=>knownTraits(h).includes('Big Heart'),tested:h=>h.dna||h.heart||h.scope};
+ const S_={price:(a,b)=>price(a)-price(b),pricehi:(a,b)=>price(b)-price(a),age:(a,b)=>age(a)-age(b)};
+ return hs.filter(F[mkFilter]).sort(S_[mkSort])}
+function marketBar(){return '<div class="cmp-chips">'+[['all','All'],['s','Short'],['m','Middle'],['l','Long'],['bh','Big Heart'],['tested','Tested']].map(([k,l])=>'<button class="small'+(mkFilter===k?' primary':'')+'" onclick="mkFilter=\''+k+'\';render()">'+l+'</button>').join('')+'<select onchange="mkSort=this.value;render()">'+[['price','Price: low to high'],['pricehi','Price: high to low'],['age','Youngest first']].map(([k,l])=>'<option value="'+k+'"'+(mkSort===k?' selected':'')+'>'+l+'</option>').join('')+'</select></div>'}
+
+/* ---------- One-time tips for later features ---------- */
+let tipShowing=false;
+function tipOnce(key,text){if(S.slot==null||tutActive()||(S.tipsSeen=S.tipsSeen||{})[key]||tipShowing)return;S.tipsSeen[key]=1;save();tipShowing=true;
+ const el=document.createElement('div');el.className='tipcard';el.innerHTML='<div class="kicker">Tip</div><p>'+text+'</p><button class="small primary">Got it</button>';el.querySelector('button').onclick=()=>{el.remove();tipShowing=false};document.body.appendChild(el)}
+function tipsCheck(){
+ if(view!=='game'||S.slot==null)return;
+ if(page==='Race day'&&raceTab==='bet')tipOnce('betting','Bet on races you haven’t entered. Odds come from the betting public, and you can watch any race you bet on.');
+ else if(page==='Race day'&&meets[meet]?.maiden)tipOnce('maiden','Maiden races are only for horses that haven’t won yet: an easier first win for young horses.');
+ else if(page==='My stable'&&herd().length>4)tipOnce('routines','Switch to Table view to sort and label your herd, and set weekly routines below so workouts and hay run themselves.');
+ else if(page==='Ranch office')tipOnce('staff','Hire a vet, farrier and head trainer in the office. Your facilities set how much of their skill they can use.');
+ else if(page==='Breeding')tipOnce('planner2','Open the breeding planner to rank every stallion for a mare by race length, Big Heart odds and defect risk.');
+ else if(S.rep>=4)tipOnce('national','Your reputation now opens the Triple Crown races for 3-year-olds. Check the race calendar.');
+ else if(mine().some(j=>j.extOpen))tipOnce('extension','A contract is ending soon. Negotiate an extension in the Jockeys room before a rival ranch makes an offer.')}
+
+/* ---------- Two of your horses in the same race ---------- */
+let coOn=false,coHorse=0,coRider=0,coPlan='Even splits';
+function playerRunner(h,j,i,plan){
+ const m=meets[i],L=m.len,[pace,drive,read]=skills(j),g=distances.indexOf(h.genes[0]),synergy=active(h,traits[9])?1.45:1;
+ const talent=(8-4*Math.abs(L-g))+Math.min(10,h.cond/10)+Math.max(0,Math.min(2,(h.mental-10)/5))+bondLevel(h.bonds[j.id]||0)*.8+(h.sex==='Gelding'?3:0);
+ const ageFactor=age(h)>=7?.89**(age(h)-6):age(h)<4?.95:1;
+ const base=(64+talent+(h.energy-70)*.10+(pace+drive+read)*.24*synergy+Math.random()*LUCK*(m.handicap?1.6:1)+(active(h,traits[0])?5:0)+(weather()==='Sloppy'&&(g===2||active(h,traits[4]))?4:0)+(weather()==='Fast'&&g===0?2:0)-(h.slump>S.tick?3:0))*ageFactor;
+ const edge=traitEdge(h.genes,m,h.broken),ideal=['Lead early','Even splits','Close late'][g],tactical=(plan===ideal?3:0)+edge.b;
+ return {name:h.name,coat:h.coat,co:true,hid:h.id,cjid:j.id,plan,genes:h.genes,marking:h.marking,base:base+tactical,early:plan==='Lead early'?8:plan==='Close late'?-6:0,late:(active(h,traits[1])?6:0)+(j.style==='Patient closer'?2:0)+edge.late,fraction:0}}
+function coPanel(mainH,mainJ){
+ const hs=herd().filter(h=>fit(h)&&h.id!==mainH?.id&&!meetIssue(h,meet)),rs=[...mine('race'),...freeAgents('race')].filter(j=>j.id!==mainJ?.id);
+ if(!coOn)return '<div class="co-box">'+button('Also enter a second horse','coOn=true;render()','small')+'</div>';
+ if(!hs.some(h=>h.id===coHorse))coHorse=hs[0]?.id||0;if(!rs.some(j=>j.id===coRider))coRider=rs[0]?.id||0;
+ return '<div class="co-box"><div class="kicker">Second entry</div>'+(hs.length&&rs.length?
+  '<div class="co-row"><select onchange="coHorse=+this.value;render()">'+hs.map(h=>'<option value="'+h.id+'"'+(h.id===coHorse?' selected':'')+'>'+h.name+' · '+Math.round(h.energy)+'%</option>').join('')+'</select>'+
+  '<select onchange="coRider=+this.value;render()">'+rs.map(j=>'<option value="'+j.id+'"'+(j.id===coRider?' selected':'')+'>'+j.name+(j.contract?'':' · free agent')+'</option>').join('')+'</select>'+
+  '<select onchange="coPlan=this.value">'+['Lead early','Even splits','Close late'].map(p=>'<option'+(p===coPlan?' selected':'')+'>'+p+'</option>').join('')+'</select></div>'+small('Both horses run in the same field. Each pays its own entry fee ('+money(meets[meet].fee)+') and needs its own jockey.')
+  :small('You need another eligible horse and a second jockey for a second entry.'))+button('Remove second entry','coOn=false;render()','small')+'</div>'}
+function addCoEntry(){
+ if(!coOn||!S.race)return;const h=H(coHorse),j=findJ(coRider),m=meets[S.race.i];
+ const ent=S.entered;S.entered=null;const iss=h?meetIssue(h,S.race.i):'x';S.entered=ent;
+ if(!h||!j||!fit(h)||iss||h.id===S.race.hid||j.id===S.race.jid||S.cash<m.fee){toast('The second entry couldn’t be added.');return}
+ pay('Race entries',-m.fee);S.race.cost+=m.fee;const t=rideTerms(j);S.race.co=[{hid:h.id,jid:j.id,pct:t.pct,bonus:t.bonus}];S.race.runners.push(playerRunner(h,j,S.race.i,coPlan));coOn=false;save()}
+function settleCo(r,sorted){
+ const lines=[];const m=meets[r.i];
+ for(const c of r.co||[]){const h=H(c.hid),j=findJ(c.jid),pos=sorted.findIndex(a=>a.co&&a.hid===c.hid)+1;if(!h||!j||!pos)continue;
+  const gross=Math.round(m.purse*diffK('purse')*(PAY[pos-1]||0)),net=gross-Math.round(gross*(c.pct??10)/100)-(pos===1?(c.bonus||0):0);pay('Purses',net);S.gross+=gross;h.earn+=gross;h.starts++;
+  if(pos===1){h.wins++;S.wins++;h.prestige+=m.prestige;const r0=S.rep;S.rep+=m.repGain;repUnlocks(r0);h.cups=(h.cups||0)+(m.cup||0);(h.mw=h.mw||{})[r.i]=(h.mw[r.i]||0)+1;h.yw=h.yw||{};(h.yw[year()]=h.yw[year()]||[]).push(r.i);if(m.diff>=1||m.tier>=1)S.stakesWins=(S.stakesWins||0)+1}
+  else{if(!active(h,traits[8]))h.slump=S.tick+2;if(h.genes.includes('Alpha')&&!h.broken){h.broken=true;h.alphaRun=0}}
+  if(pos<=3)S.top3=(S.top3||0)+1;fireSigns(h,j);
+  h.energy=Math.max(0,h.energy-30-m.len*5-(m.tier===2&&!h.genes.includes('Good Traveler')?5:0));h.cond=Math.min(100,h.cond+(age(h)<=3?12:8));h.raced=S.tick;h.bonds[j.id]=(h.bonds[j.id]||0)+1;j.rides++;if(pos===1)j.wins++;else if(pos<=3)j.places++;gainXp(j,pos===1?.2:.12);
+  raceSigns(h,m.len,c.plan||'Even splits',m);
+  if(Math.random()<.045*(h.genes.includes('Shelly Feet')?1.7:1)/(1+vetPow()+S.barn*.2)){h.injury=S.tick+Math.max(2,4-Math.floor(vetPow()));h.sound=Math.max(0,snd(h)-10)}
+  h.races=(h.races||[]).concat([{t:S.tick,i:r.i,pos,n:sorted.length,gross,jid:j.id,rating:Math.round(sorted[pos-1].base)}]).slice(-80);
+  lines.push(h.name+' finished '+ORD[pos-1]+' and brought home '+money(net)+'.');note(h.name+' finished '+ORD[pos-1]+' in '+m.name+' and brought home '+money(net)+'.')}
+ return lines}
+
+function sharedSet(m,s){if(!m||!s)return new Set;const a=lineage(m),b=lineage(s);a.set(m.id,0);b.set(s.id,0);return new Set([...a.keys()].filter(id=>b.has(id)))}
+function inFoalList(){const ms=herd().filter(h=>h.preg);return ms.length?'<h3 style="margin-top:16px">Mares in foal</h3>'+ms.map(h=>'<div class="row record"><div><b>'+h.name+'</b><div class="sub">by '+(H(h.preg.sire)?.name||'?')+'</div></div><span class="due">Due in '+ago(Math.max(1,h.preg.due-S.tick))+'</span></div>').join(''):''}
+function tagSelect(h){return h.owner==='ranch'?'<label class="check">Label <select onchange="setTag('+h.id+',this.value)">'+TAGS.map(t=>'<option value="'+t+'"'+((h.tag||'')===t?' selected':'')+'>'+(t||'—')+'</option>').join('')+'</select></label>':''}
 
 /* ---------- Rival ranches at a glance ---------- */
 function rivalsPanel(){return '<div class="panel"><h2>Rival ranches</h2>'+small('Four established ranches race against you all season. Like you, they train their horses, sign and develop jockeys, and breed new horses. They DNA test and heart scan their foals and keep the most promising ones, so their stables improve over time. Their best stallions retire to stud, where you can book them.')+
